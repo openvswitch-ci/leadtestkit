@@ -1,4 +1,49 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 537000,
+      "name": "[ovs-dev,PATCHovn,v0] controller: Handle local datapath removal incrementally.",
+      "date": "2026-11-30T19:46:59+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=537000",
+      "submitter": {
+        "name": "Lucas Vargas Dias",
+        "email": "lucas.vdias@magalu.cloud"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-11-30T19:50:15Z",
+      "patches": [
+        {
+          "id": 2355252,
+          "number": 1,
+          "name": "[ovs-dev,PATCHovn,v0] controller: Handle local datapath removal incrementally.",
+          "msgid": "<20261130194659.2634366-1-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-11-30T19:50:23Z",
+              "action": "discovered",
+              "detail": "Found in series 537000.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46497258467/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T19:50:15Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46497258467/attempts/1"
+        },
+        {
+          "time": "2026-11-30T19:50:23Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46497258467/attempts/1"
+        }
+      ]
+    }
+  ]
 }
