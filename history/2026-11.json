@@ -30633,6 +30633,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46383287986/attempts/1"
+            },
+            {
+              "time": "2026-11-30T08:53:06Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-November/061144.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46385418025/attempts/1"
             }
           ]
         },
@@ -30979,6 +30985,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46383287986/attempts/1"
+            },
+            {
+              "time": "2026-11-30T08:53:19Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-November/061145.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46385418025/attempts/1"
             }
           ]
         }
