@@ -346,6 +346,12 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061318.html",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46736967223/attempts/1"
+            },
+            {
+              "time": "2026-12-01T20:44:05Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061319.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46739774310/attempts/1"
             }
           ]
         }
