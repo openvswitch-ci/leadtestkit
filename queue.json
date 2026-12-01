@@ -12,21 +12,90 @@
         "email": "i.maximets@ovn.org"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "01f19edfb646a34ebdf4bf8e80effb907d6a6767",
+        "why": "default"
+      },
+      "branch": "series_537254",
       "discovered": "2026-12-01T14:19:44Z",
+      "started": "2026-12-01T14:23:08Z",
       "patches": [
         {
           "id": 2355840,
           "number": 1,
           "name": "[ovs-dev] github: Switch MacOS runner to Intel.",
           "msgid": "<20261201140718.3528080-1-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH] github: Switch MacOS runner to Intel.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "1fd7fef78f5dfade37c12c12ba43bc289111406b",
+          "pushed": "2026-12-01T14:23:16Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (01f19edfb646).",
+              "updated": "2026-12-01T14:23:16Z",
+              "completed": "2026-12-01T14:23:16Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537254.2355840.apply-robot.final.1796134988.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537254-2355840-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-01T14:23:20Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-01T14:19:50Z",
               "action": "discovered",
               "detail": "Found in series 537254.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46663793127/attempts/1"
+            },
+            {
+              "time": "2026-12-01T14:23:16Z",
+              "action": "applied",
+              "detail": "Commit 1fd7fef78f5dfade37c12c12ba43bc289111406b on base main (01f19edfb646a34ebdf4bf8e80effb907d6a6767).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46666627886/attempts/1"
+            },
+            {
+              "time": "2026-12-01T14:23:18Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537254 to 1fd7fef78f5dfade37c12c12ba43bc289111406b.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46666627886/attempts/1"
+            },
+            {
+              "time": "2026-12-01T14:23:20Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 1fd7fef78f5dfade37c12c12ba43bc289111406b (request 537254-2355840-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46666627886/attempts/1"
+            },
+            {
+              "time": "2026-12-01T14:23:21Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537254.2355840.apply-robot.final.1796134988.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46666627886/attempts/1"
             }
           ]
         }
@@ -43,6 +112,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46663793127/attempts/1"
+        },
+        {
+          "time": "2026-12-01T14:23:13Z",
+          "action": "base-selected",
+          "detail": "main at 01f19edfb646a34ebdf4bf8e80effb907d6a6767: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46666627886/attempts/1"
         }
       ]
     }
