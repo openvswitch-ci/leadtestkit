@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 537254,
+      "name": "[ovs-dev] github: Switch MacOS runner to Intel.",
+      "version": 1,
+      "date": "2026-12-01T14:07:15+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=537254",
+      "submitter": {
+        "name": "Ilya Maximets",
+        "email": "i.maximets@ovn.org"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-01T14:19:44Z",
+      "patches": [
+        {
+          "id": 2355840,
+          "number": 1,
+          "name": "[ovs-dev] github: Switch MacOS runner to Intel.",
+          "msgid": "<20261201140718.3528080-1-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-01T14:19:50Z",
+              "action": "discovered",
+              "detail": "Found in series 537254.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46663793127/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-01T14:19:44Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46663793127/attempts/1"
+        },
+        {
+          "time": "2026-12-01T14:19:50Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46663793127/attempts/1"
+        }
+      ]
+    }
+  ]
 }
