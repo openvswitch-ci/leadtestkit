@@ -1,4 +1,131 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 537446,
+      "name": "[ovs-dev,v5] python: poller: Use poll(2) instead of select(2).",
+      "version": 5,
+      "date": "2026-12-02T05:27:27+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=537446",
+      "submitter": {
+        "name": "이규영",
+        "email": "kyu0.lee@samsung.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "e57b0038ca2662759907d2368a2e9f284dfa2fed",
+        "why": "default"
+      },
+      "branch": "series_537446",
+      "discovered": "2026-12-02T05:37:51Z",
+      "started": "2026-12-02T05:38:12Z",
+      "patches": [
+        {
+          "id": 2356504,
+          "number": 1,
+          "name": "[ovs-dev,v5] python: poller: Use poll(2) instead of select(2).",
+          "msgid": "<20261202052727epcms3p8bfae3b80347c31016f9cd34c9d030954@epcms3p8>",
+          "subject": "[ovs-dev] [PATCH v5] python: poller: Use poll(2) instead of select(2).",
+          "sender": {
+            "name": "이규영",
+            "email": "kyu0.lee@samsung.com"
+          },
+          "status": "pushed",
+          "sha": "83ac52c36a15db9b4bbb339b4db3be5b01447f4f",
+          "pushed": "2026-12-02T05:38:18Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e57b0038ca26).",
+              "updated": "2026-12-02T05:38:18Z",
+              "completed": "2026-12-02T05:38:18Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537446.2356504.apply-robot.final.1796189892.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537446-2356504-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-02T05:38:22Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T05:38:03Z",
+              "action": "discovered",
+              "detail": "Found in series 537446.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+            },
+            {
+              "time": "2026-12-02T05:38:18Z",
+              "action": "applied",
+              "detail": "Commit 83ac52c36a15db9b4bbb339b4db3be5b01447f4f on base main (e57b0038ca2662759907d2368a2e9f284dfa2fed).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+            },
+            {
+              "time": "2026-12-02T05:38:20Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537446 to 83ac52c36a15db9b4bbb339b4db3be5b01447f4f.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+            },
+            {
+              "time": "2026-12-02T05:38:22Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 83ac52c36a15db9b4bbb339b4db3be5b01447f4f (request 537446-2356504-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+            },
+            {
+              "time": "2026-12-02T05:38:24Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537446.2356504.apply-robot.final.1796189892.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-02T05:37:51Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+        },
+        {
+          "time": "2026-12-02T05:38:09Z",
+          "action": "submitter",
+          "detail": "Patchwork recorded 이규영 via dev <ovs-dev@openvswitch.org>, rewritten by the list; the sender of the patch email is \"이규영\" <kyu0.lee@samsung.com>.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+        },
+        {
+          "time": "2026-12-02T05:38:09Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+        },
+        {
+          "time": "2026-12-02T05:38:15Z",
+          "action": "base-selected",
+          "detail": "main at e57b0038ca2662759907d2368a2e9f284dfa2fed: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46818454767/attempts/1"
+        }
+      ]
+    }
+  ]
 }
