@@ -548,7 +548,7 @@
             "name": "Bekei Park",
             "email": "forq999@iteasy.co.kr"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "ae378fccfe7bd1d27b189e4bbc6e368e09b9e690",
           "pushed": "2026-12-02T07:17:01Z",
           "runs": [
@@ -780,6 +780,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.537453.2356519.github-robot-build-and-test.final.1796194614.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46836251394/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/46831391734/attempts/1"
+            },
+            {
+              "time": "2026-12-02T08:04:18Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46836251394/attempts/1"
             }
           ]
         }
