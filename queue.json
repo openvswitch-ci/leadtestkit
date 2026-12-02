@@ -34,7 +34,7 @@
             "name": "Bekei Park",
             "email": "forq999@iteasy.co.kr"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "76552f5d35135aae761a974bdfd0d3497ff40251",
           "pushed": "2026-12-02T06:57:18Z",
           "runs": [
@@ -266,6 +266,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.537453.2356518.github-robot-build-and-test.final.1796194614.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46832105652/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/46828712022/attempts/1"
+            },
+            {
+              "time": "2026-12-02T07:30:37Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46832105652/attempts/1"
             }
           ]
         },
@@ -331,8 +337,8 @@
               "id": 46829199801,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/46829199801",
-              "status": "queued",
-              "updated": "2026-12-02T07:04:34Z",
+              "status": "in_progress",
+              "updated": "2026-12-02T07:30:39Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -482,6 +488,13 @@
               "action": "check-posted",
               "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061342.html",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46830081616/attempts/1"
+            },
+            {
+              "time": "2026-12-02T07:30:39Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 46829199801, attempt 1: in_progress.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46832105652/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/46829199801/attempts/1"
             }
           ]
         },
