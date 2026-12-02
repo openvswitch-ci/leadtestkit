@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 537578,
+      "name": "[ovs-dev,v5] conntrack: Log one line per connection at purge.",
+      "version": 5,
+      "date": "2026-12-02T14:10:58+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=537578",
+      "submitter": {
+        "name": "Thilak Raj Surendra Babu",
+        "email": "s.thilakraj@gmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-02T14:37:23Z",
+      "patches": [
+        {
+          "id": 2356934,
+          "number": 1,
+          "name": "[ovs-dev,v5] conntrack: Log one line per connection at purge.",
+          "msgid": "<20261202141058.2867941-1-s.thilakraj@gmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-02T14:37:37Z",
+              "action": "discovered",
+              "detail": "Found in series 537578.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46901816310/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-02T14:37:23Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46901816310/attempts/1"
+        },
+        {
+          "time": "2026-12-02T14:37:37Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46901816310/attempts/1"
+        }
+      ]
+    }
+  ]
 }
