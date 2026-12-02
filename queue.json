@@ -33,7 +33,7 @@
             "name": "이규영",
             "email": "kyu0.lee@samsung.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "83ac52c36a15db9b4bbb339b4db3be5b01447f4f",
           "pushed": "2026-12-02T05:38:18Z",
           "runs": [
@@ -288,6 +288,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.537446.2356504.github-robot-build-and-test.final.1796189892.2@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46824120197/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/46818572695/attempts/2"
+            },
+            {
+              "time": "2026-12-02T06:26:38Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46824120197/attempts/1"
             }
           ]
         }
