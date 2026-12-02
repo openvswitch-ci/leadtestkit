@@ -37,7 +37,6 @@
           "status": "pushed",
           "sha": "76552f5d35135aae761a974bdfd0d3497ff40251",
           "pushed": "2026-12-02T06:57:18Z",
-          "comments_pending": true,
           "runs": [
             {
               "kind": "apply",
@@ -243,7 +242,6 @@
           "status": "pushed",
           "sha": "5b99d9e51d3f8bf4d5928c29af4c8950ac9bf754",
           "pushed": "2026-12-02T07:00:54Z",
-          "comments_pending": true,
           "runs": [
             {
               "kind": "apply",
@@ -439,9 +437,9 @@
             "name": "Bekei Park",
             "email": "forq999@iteasy.co.kr"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "ae378fccfe7bd1d27b189e4bbc6e368e09b9e690",
-          "comments_pending": true,
+          "pushed": "2026-12-02T07:17:01Z",
           "runs": [
             {
               "kind": "apply",
@@ -459,6 +457,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537453-2356519-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-02T07:17:04Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -479,6 +488,18 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537453.2356519.apply-robot.final.1796194614.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46828052780/attempts/1"
+            },
+            {
+              "time": "2026-12-02T07:17:02Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537453 to ae378fccfe7bd1d27b189e4bbc6e368e09b9e690.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46830081616/attempts/1"
+            },
+            {
+              "time": "2026-12-02T07:17:04Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit ae378fccfe7bd1d27b189e4bbc6e368e09b9e690 (request 537453-2356519-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46830081616/attempts/1"
             }
           ]
         }
