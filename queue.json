@@ -33,7 +33,7 @@
             "name": "Xavier Simonart",
             "email": "xsimonar@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "419b258577639229e3aec37a895839ba5ee7d95a",
           "pushed": "2026-12-02T16:35:39Z",
           "runs": [
@@ -210,6 +210,12 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.537615.2357028.github-robot-freebsd-build-and-test.final.1796229329.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46939207265/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/46927016039/attempts/1"
+            },
+            {
+              "time": "2026-12-02T18:34:52Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/46939207265/attempts/1"
             }
           ]
         }
