@@ -3,21 +3,121 @@
   "series": [
     {
       "id": 537952,
-      "name": "",
-      "date": "",
+      "name": "[ovs-dev,v5] stream-ssl: Fix setting key and certificate.",
+      "version": 5,
+      "date": "2026-12-03T16:44:33+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=537952",
       "submitter": {
-        "email": ""
+        "name": "Xavier Simonart",
+        "email": "xsimonar@redhat.com"
       },
-      "total": 0,
-      "status": "new",
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "05e53b9dbffd43a4758332ff0e52652d155d6572",
+        "why": "default"
+      },
+      "branch": "series_537952",
       "discovered": "2026-12-03T17:16:28Z",
-      "patches": [],
+      "started": "2026-12-03T17:57:25Z",
+      "patches": [
+        {
+          "id": 2358053,
+          "number": 1,
+          "name": "[ovs-dev,v5] stream-ssl: Fix setting key and certificate.",
+          "msgid": "<20261203164433.803864-1-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v5] stream-ssl: Fix setting key and certificate.",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "db3850c7a22f882b3fe07da3842a33efaff2768f",
+          "pushed": "2026-12-03T17:57:53Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-03T17:57:53Z",
+              "completed": "2026-12-03T17:57:53Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537952.2358053.apply-robot.final.1796320645.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537952-2358053-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-03T17:57:56Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-03T17:57:22Z",
+              "action": "discovered",
+              "detail": "Found in series 537952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1"
+            },
+            {
+              "time": "2026-12-03T17:57:53Z",
+              "action": "applied",
+              "detail": "Commit db3850c7a22f882b3fe07da3842a33efaff2768f on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1"
+            },
+            {
+              "time": "2026-12-03T17:57:54Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537952 to db3850c7a22f882b3fe07da3842a33efaff2768f.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1"
+            },
+            {
+              "time": "2026-12-03T17:57:56Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit db3850c7a22f882b3fe07da3842a33efaff2768f (request 537952-2358053-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1"
+            },
+            {
+              "time": "2026-12-03T17:57:57Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537952.2358053.apply-robot.final.1796320645.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1"
+            }
+          ]
+        }
+      ],
       "decisions": [
         {
           "time": "2026-12-03T17:16:28Z",
           "action": "discovered",
           "detail": "Found in Patchwork.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47158718302/attempts/1"
+        },
+        {
+          "time": "2026-12-03T17:57:22Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1"
+        },
+        {
+          "time": "2026-12-03T17:57:49Z",
+          "action": "base-selected",
+          "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1"
         }
       ]
     }
