@@ -100,14 +100,23 @@
               "id": 47168375729,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47168375729",
-              "status": "in_progress",
-              "updated": "2026-12-03T18:03:23Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-03T18:08:55Z",
+              "completed": "2026-12-03T18:08:55Z",
               "pending": {
+                "check": "skipped",
                 "email": "sent",
                 "message_id": "<leadtest.537952.2358053.github-robot-freebsd-build-and-test.pending.1796320645.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537952.2358053.github-robot-freebsd-build-and-test.final.1796320645.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             }
           ],
           "decisions": [
@@ -180,6 +189,20 @@
               "time": "2026-12-03T18:03:31Z",
               "action": "report-sent",
               "detail": "Sent pending email for github-robot: FreeBSD Build and Test (pending). Message-ID: <leadtest.537952.2358053.github-robot-freebsd-build-and-test.pending.1796320645.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47168375729/attempts/1"
+            },
+            {
+              "time": "2026-12-03T18:08:55Z",
+              "action": "workflow-updated",
+              "detail": "FreeBSD Build and Test run 47168375729, attempt 1: completed: success.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47168375729/attempts/1"
+            },
+            {
+              "time": "2026-12-03T18:08:56Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.537952.2358053.github-robot-freebsd-build-and-test.final.1796320645.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47167340224/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47168375729/attempts/1"
             }
