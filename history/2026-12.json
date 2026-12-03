@@ -2838,6 +2838,59 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47013089789/attempts/1"
         }
       ]
+    },
+    {
+      "id": 537901,
+      "name": "[ovs-dev,net] MAINTAINERS: Update Eelco Chaudron's and Aaron Conole's email addresses.",
+      "version": 1,
+      "date": "2026-12-03T13:51:26+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=537901",
+      "submitter": {
+        "name": "Aaron Conole",
+        "email": "aconole@redhat.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-03T13:52:55Z",
+      "finished": "2026-12-03T13:53:02Z",
+      "patches": [
+        {
+          "id": 2357918,
+          "number": 1,
+          "name": "[ovs-dev,net] MAINTAINERS: Update Eelco Chaudron's and Aaron Conole's email addresses.",
+          "msgid": "<20261203135126.3842055-1-aconole@redhat.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-03T13:53:07Z",
+              "action": "discovered",
+              "detail": "Found in series 537901.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47120314972/attempts/1"
+            },
+            {
+              "time": "2026-12-03T13:53:07Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47120314972/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-03T13:52:55Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47120314972/attempts/1"
+        },
+        {
+          "time": "2026-12-03T13:53:07Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47120314972/attempts/1"
+        }
+      ]
     }
   ]
 }
