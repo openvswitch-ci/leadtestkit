@@ -3270,8 +3270,9 @@
             "name": "David Marchand",
             "email": "david.marchand@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "dc0da417954c811e3bc39df50434d80ea1c89d84",
+          "pushed": "2026-12-04T12:18:30Z",
           "runs": [
             {
               "kind": "apply",
@@ -3289,6 +3290,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538154-2358577-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-04T12:18:33Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -3315,6 +3327,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061537.html",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47299150222/attempts/1"
+            },
+            {
+              "time": "2026-12-04T12:18:31Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538154 to dc0da417954c811e3bc39df50434d80ea1c89d84.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47331322768/attempts/1"
+            },
+            {
+              "time": "2026-12-04T12:18:33Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit dc0da417954c811e3bc39df50434d80ea1c89d84 (request 538154-2358577-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47331322768/attempts/1"
             }
           ]
         },
