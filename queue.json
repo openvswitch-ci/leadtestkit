@@ -33,7 +33,7 @@
             "name": "Aaron Conole",
             "email": "aconole@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "8c259845127fa6f46d3ddbd0dad152e281f3dad3",
           "pushed": "2026-12-04T20:57:33Z",
           "comments_seen": 3802485,
@@ -268,6 +268,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.538288.2358981.github-robot-build-and-test.final.1796417846.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47427974105/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47423816933/attempts/1"
+            },
+            {
+              "time": "2026-12-04T21:31:32Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47427974105/attempts/1"
             }
           ]
         }
