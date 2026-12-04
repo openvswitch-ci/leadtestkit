@@ -1,4 +1,125 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538246,
+      "name": "[ovs-dev] ovs-monitor-ipsec: Use a temporary directory for the p12 file.",
+      "version": 1,
+      "date": "2026-12-04T15:31:44+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538246",
+      "submitter": {
+        "name": "Ilya Maximets",
+        "email": "i.maximets@ovn.org"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "05e53b9dbffd43a4758332ff0e52652d155d6572",
+        "why": "default"
+      },
+      "branch": "series_538246",
+      "discovered": "2026-12-04T15:43:30Z",
+      "started": "2026-12-04T15:45:45Z",
+      "patches": [
+        {
+          "id": 2358859,
+          "number": 1,
+          "name": "[ovs-dev] ovs-monitor-ipsec: Use a temporary directory for the p12 file.",
+          "msgid": "<20261204153145.4002294-1-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH] ovs-monitor-ipsec: Use a temporary directory for the p12 file.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "d2f91ad69da2b103d8a3fd10e1c2efc1330f2022",
+          "pushed": "2026-12-04T15:46:39Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T15:46:39Z",
+              "completed": "2026-12-04T15:46:39Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538246.2358859.apply-robot.final.1796399145.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538246-2358859-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-04T15:46:44Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T15:45:44Z",
+              "action": "discovered",
+              "detail": "Found in series 538246.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+            },
+            {
+              "time": "2026-12-04T15:46:39Z",
+              "action": "applied",
+              "detail": "Commit d2f91ad69da2b103d8a3fd10e1c2efc1330f2022 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+            },
+            {
+              "time": "2026-12-04T15:46:42Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538246 to d2f91ad69da2b103d8a3fd10e1c2efc1330f2022.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+            },
+            {
+              "time": "2026-12-04T15:46:44Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit d2f91ad69da2b103d8a3fd10e1c2efc1330f2022 (request 538246-2358859-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+            },
+            {
+              "time": "2026-12-04T15:46:45Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538246.2358859.apply-robot.final.1796399145.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-04T15:43:30Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+        },
+        {
+          "time": "2026-12-04T15:45:44Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+        },
+        {
+          "time": "2026-12-04T15:46:38Z",
+          "action": "base-selected",
+          "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47366859727/attempts/1"
+        }
+      ]
+    }
+  ]
 }
