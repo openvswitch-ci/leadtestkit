@@ -33,10 +33,10 @@
             "name": "Tomasz Wałaszek",
             "email": "tomasz@walaszek.net"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "a202573fc66178be132b5f59decfbaa3e91145c0",
           "pushed": "2026-12-04T00:45:51Z",
-          "comments_pending": true,
+          "comments_seen": 3801796,
           "runs": [
             {
               "kind": "apply",
@@ -289,6 +289,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.538077.2358337.github-robot-build-and-test.final.1796345144.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47242916696/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47239435219/attempts/1"
+            },
+            {
+              "time": "2026-12-04T01:37:02Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47242916696/attempts/1"
             }
           ]
         }
