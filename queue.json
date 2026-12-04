@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538077,
+      "name": "[ovs-dev,v2] ovsdb-server: Use time based retention for the transaction history.",
+      "version": 2,
+      "date": "2026-12-03T23:47:28+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538077",
+      "submitter": {
+        "name": "Tomasz Wałaszek",
+        "email": "tomasz@walaszek.net"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-04T00:03:59Z",
+      "patches": [
+        {
+          "id": 2358337,
+          "number": 1,
+          "name": "[ovs-dev,v2] ovsdb-server: Use time based retention for the transaction history.",
+          "msgid": "<20261203234719.513993-1-tomasz@walaszek.net>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-04T00:06:48Z",
+              "action": "discovered",
+              "detail": "Found in series 538077.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47231279519/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-04T00:03:59Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47231279519/attempts/1"
+        },
+        {
+          "time": "2026-12-04T00:06:48Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47231279519/attempts/1"
+        }
+      ]
+    }
+  ]
 }
