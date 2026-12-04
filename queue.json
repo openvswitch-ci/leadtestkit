@@ -1,4 +1,906 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538154,
+      "name": "Refactoring netdev_dpdk.",
+      "version": 3,
+      "date": "2026-12-04T08:23:31+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538154",
+      "submitter": {
+        "name": "David Marchand",
+        "email": "david.marchand@redhat.com"
+      },
+      "total": 16,
+      "cover_id": 2358565,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "05e53b9dbffd43a4758332ff0e52652d155d6572",
+        "why": "default"
+      },
+      "branch": "series_538154",
+      "discovered": "2026-12-04T08:26:03Z",
+      "started": "2026-12-04T08:26:09Z",
+      "patches": [
+        {
+          "id": 2358566,
+          "number": 1,
+          "name": "[ovs-dev,v3,01/16] netdev-dpdk: Hide some rte_flow error helper.",
+          "msgid": "<20261204082348.3472446-2-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 01/16] netdev-dpdk: Hide some rte_flow error helper.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "6b7cb37e49983218f1b57751ba8c0af9d68708f0",
+          "pushed": "2026-12-04T08:27:50Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358566.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538154-2358566-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-04T08:27:54Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 6b7cb37e49983218f1b57751ba8c0af9d68708f0 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:51Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538154 to 6b7cb37e49983218f1b57751ba8c0af9d68708f0.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:54Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 6b7cb37e49983218f1b57751ba8c0af9d68708f0 (request 538154-2358566-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:55Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358566.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358567,
+          "number": 2,
+          "name": "[ovs-dev,v3,02/16] netdev-dpdk: Cleanup netdev ops.",
+          "msgid": "<20261204082348.3472446-3-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 02/16] netdev-dpdk: Cleanup netdev ops.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "44edd38255b626d0dec6e36a8c5223e7ca538d23",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358567.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 44edd38255b626d0dec6e36a8c5223e7ca538d23 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:56Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358567.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358569,
+          "number": 3,
+          "name": "[ovs-dev,v3,03/16] netdev-dpdk: Separate ethernet and vhost netdev ops.",
+          "msgid": "<20261204082348.3472446-4-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 03/16] netdev-dpdk: Separate ethernet and vhost netdev ops.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "86e4311b98121ef0f7913a27476a3376a960be79",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358569.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 86e4311b98121ef0f7913a27476a3376a960be79 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:58Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358569.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358568,
+          "number": 4,
+          "name": "[ovs-dev,v3,04/16] netdev-dpdk: Propagate error for QoS queue stats.",
+          "msgid": "<20261204082348.3472446-5-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 04/16] netdev-dpdk: Propagate error for QoS queue stats.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "50809945802b5786c11d5fb2d0a8d8ab98172f9a",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358568.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 50809945802b5786c11d5fb2d0a8d8ab98172f9a on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:59Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358568.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358570,
+          "number": 5,
+          "name": "[ovs-dev,v3,05/16] netdev-dpdk: Remove unused per device buffer size.",
+          "msgid": "<20261204082348.3472446-6-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 05/16] netdev-dpdk: Remove unused per device buffer size.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "b91203986cd99e9d123e9104285440644b163351",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358570.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit b91203986cd99e9d123e9104285440644b163351 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:01Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358570.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358571,
+          "number": 6,
+          "name": "[ovs-dev,v3,06/16] netdev-dpdk: Fix leak for per port mempool.",
+          "msgid": "<20261204082348.3472446-7-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 06/16] netdev-dpdk: Fix leak for per port mempool.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "7a65360d48392e3b8008f5b02dcd497aafd5e47b",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358571.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 7a65360d48392e3b8008f5b02dcd497aafd5e47b on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:02Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358571.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358572,
+          "number": 7,
+          "name": "[ovs-dev,v3,07/16] netdev-dpdk: Isolate mempool creation from netdev_dpdk.",
+          "msgid": "<20261204082348.3472446-8-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 07/16] netdev-dpdk: Isolate mempool creation from netdev_dpdk.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "48d7819a8edc2baab2ef24e6b276d5c093ed4890",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358572.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 48d7819a8edc2baab2ef24e6b276d5c093ed4890 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:02Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358572.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358573,
+          "number": 8,
+          "name": "[ovs-dev,v3,08/16] netdev-dpdk: Unregister vhost driver on construct failure.",
+          "msgid": "<20261204082348.3472446-9-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 08/16] netdev-dpdk: Unregister vhost driver on construct failure.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "65f9969a37998971c60c4bfb1f4702ce93ce291a",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358573.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 65f9969a37998971c60c4bfb1f4702ce93ce291a on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:04Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358573.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358574,
+          "number": 9,
+          "name": "[ovs-dev,v3,09/16] netdev-dpdk: Narrow global dpdk mutex scope.",
+          "msgid": "<20261204082348.3472446-10-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 09/16] netdev-dpdk: Narrow global dpdk mutex scope.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "6fac50c19c680aefd06ac853c93e7532838e71fa",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358574.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 6fac50c19c680aefd06ac853c93e7532838e71fa on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:05Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358574.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358575,
+          "number": 10,
+          "name": "[ovs-dev,v3,10/16] netdev-dpdk: Separate ethernet and vhost specific fields.",
+          "msgid": "<20261204082348.3472446-11-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 10/16] netdev-dpdk: Separate ethernet and vhost specific fields.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "a2c89960d70305f21f6540a7997539fe6f736661",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358575.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit a2c89960d70305f21f6540a7997539fe6f736661 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:07Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358575.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358576,
+          "number": 11,
+          "name": "[ovs-dev,v3,11/16] netdev-dpdk: Move common fields and associated helpers.",
+          "msgid": "<20261204082348.3472446-12-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 11/16] netdev-dpdk: Move common fields and associated helpers.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "d3feb4fc436114d5371f42db8438ec14215c3380",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358576.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit d3feb4fc436114d5371f42db8438ec14215c3380 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:08Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358576.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358580,
+          "number": 12,
+          "name": "[ovs-dev,v3,12/16] netdev-dpdk: Move mempool code.",
+          "msgid": "<20261204082348.3472446-13-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 12/16] netdev-dpdk: Move mempool code.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "a4fa2afa268df3054b2c9cda9efd32e39841110d",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358580.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit a4fa2afa268df3054b2c9cda9efd32e39841110d on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:09Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358580.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358578,
+          "number": 13,
+          "name": "[ovs-dev,v3,13/16] netdev-dpdk: Move QoS code.",
+          "msgid": "<20261204082348.3472446-14-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 13/16] netdev-dpdk: Move QoS code.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "08aef0443f0539d980687da4db9928f2edf21678",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358578.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit 08aef0443f0539d980687da4db9928f2edf21678 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:10Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358578.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358577,
+          "number": 14,
+          "name": "[ovs-dev,v3,14/16] netdev-dpdk: Move transmission code.",
+          "msgid": "<20261204082348.3472446-15-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 14/16] netdev-dpdk: Move transmission code.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "dc0da417954c811e3bc39df50434d80ea1c89d84",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358577.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit dc0da417954c811e3bc39df50434d80ea1c89d84 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:11Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358577.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358579,
+          "number": 15,
+          "name": "[ovs-dev,v3,15/16] netdev-dpdk: Store vhost ports in a separate list.",
+          "msgid": "<20261204082348.3472446-16-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 15/16] netdev-dpdk: Store vhost ports in a separate list.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "bf29ba3f45901d525b45273c06a06c7a3a88a045",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358579.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit bf29ba3f45901d525b45273c06a06c7a3a88a045 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:12Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358579.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358581,
+          "number": 16,
+          "name": "[ovs-dev,v3,16/16] netdev-dpdk: Split ethernet and vhost netdevs.",
+          "msgid": "<20261204082348.3472446-17-david.marchand@redhat.com>",
+          "subject": "[ovs-dev] [PATCH v3 16/16] netdev-dpdk: Split ethernet and vhost netdevs.",
+          "sender": {
+            "name": "David Marchand",
+            "email": "david.marchand@redhat.com"
+          },
+          "status": "applied",
+          "sha": "ba5da3e851fa1890a2c5386c1367d86785c680be",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-04T08:27:50Z",
+              "completed": "2026-12-04T08:27:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538154.2358581.apply-robot.final.1796372769.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T08:26:09Z",
+              "action": "discovered",
+              "detail": "Found in series 538154.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:27:50Z",
+              "action": "applied",
+              "detail": "Commit ba5da3e851fa1890a2c5386c1367d86785c680be on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            },
+            {
+              "time": "2026-12-04T08:28:13Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538154.2358581.apply-robot.final.1796372769.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-04T08:26:03Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+        },
+        {
+          "time": "2026-12-04T08:26:09Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 16 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+        },
+        {
+          "time": "2026-12-04T08:27:47Z",
+          "action": "base-selected",
+          "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47296960881/attempts/1"
+        }
+      ]
+    }
+  ]
 }
