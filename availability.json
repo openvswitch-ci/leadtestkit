@@ -4,7 +4,7 @@
   "failing": {
     "github": {
       "service": "github",
-      "since": "2026-12-04T01:12:34Z",
+      "since": "2026-12-04T01:18:45Z",
       "reason": "HTTP 502 from https://api.github.com/repos/openvswitch-ci/ovs-test/actions/runs/47239435219/jobs?filter=latest&per_page=100 with response \"{\\n \\\"message\\\": \\\"Server Error\\\"\\n}\""
     },
     "patchwork": {
@@ -4512,6 +4512,12 @@
       "service": "github",
       "since": "2026-12-04T00:58:03Z",
       "until": "2026-12-04T00:58:21Z",
+      "reason": "HTTP 502 from https://api.github.com/repos/openvswitch-ci/ovs-test/actions/runs/47239435219/jobs?filter=latest&per_page=100 with response \"{\\n \\\"message\\\": \\\"Server Error\\\"\\n}\""
+    },
+    {
+      "service": "github",
+      "since": "2026-12-04T01:12:34Z",
+      "until": "2026-12-04T01:17:53Z",
       "reason": "HTTP 502 from https://api.github.com/repos/openvswitch-ci/ovs-test/actions/runs/47239435219/jobs?filter=latest&per_page=100 with response \"{\\n \\\"message\\\": \\\"Server Error\\\"\\n}\""
     }
   ]
