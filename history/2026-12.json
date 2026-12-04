@@ -3578,6 +3578,59 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47242916696/attempts/1"
         }
       ]
+    },
+    {
+      "id": 538141,
+      "name": "[ovs-dev,net,v2] net: mpls: clear stale inner state on pop",
+      "version": 2,
+      "date": "2026-12-04T07:06:12+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538141",
+      "submitter": {
+        "name": "Lin Jiapeng",
+        "email": "ljp1205831794@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-04T07:19:31Z",
+      "finished": "2026-12-04T07:27:52Z",
+      "patches": [
+        {
+          "id": 2358518,
+          "number": 1,
+          "name": "[ovs-dev,net,v2] net: mpls: clear stale inner state on pop",
+          "msgid": "<20261204070712.82311-1-ljp1205831794@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-04T07:27:57Z",
+              "action": "discovered",
+              "detail": "Found in series 538141.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47288664225/attempts/1"
+            },
+            {
+              "time": "2026-12-04T07:27:57Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47288664225/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-04T07:19:31Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47286672825/attempts/1"
+        },
+        {
+          "time": "2026-12-04T07:27:57Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47288664225/attempts/1"
+        }
+      ]
     }
   ]
 }
