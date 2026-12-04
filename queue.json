@@ -36,7 +36,7 @@
           "status": "pushed",
           "sha": "8c259845127fa6f46d3ddbd0dad152e281f3dad3",
           "pushed": "2026-12-04T20:57:33Z",
-          "comments_pending": true,
+          "comments_seen": 3802485,
           "runs": [
             {
               "kind": "apply",
@@ -90,6 +90,7 @@
               "status": "in_progress",
               "updated": "2026-12-04T21:10:06Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.538288.2358981.github-robot-build-and-test.pending.1796417846.1@ovn.org>"
               },
@@ -221,6 +222,12 @@
               "detail": "Build and Test run 47423816933, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47425447808/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47423816933/attempts/1"
+            },
+            {
+              "time": "2026-12-04T21:13:42Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/openvswitch-ci/ovs-test/actions/runs/47423816933.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47425447808/attempts/1"
             }
           ]
         }
