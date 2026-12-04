@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538288,
+      "name": "[ovs-dev] ovsdb: Fix divide-by-zero and overflow detection in mul_int().",
+      "version": 1,
+      "date": "2026-12-04T20:48:19+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538288",
+      "submitter": {
+        "name": "Aaron Conole",
+        "email": "aconole@ovn.org"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-04T20:51:29Z",
+      "patches": [
+        {
+          "id": 2358981,
+          "number": 1,
+          "name": "[ovs-dev] ovsdb: Fix divide-by-zero and overflow detection in mul_int().",
+          "msgid": "<20261204204819.1855213-1-aconole@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-04T20:51:37Z",
+              "action": "discovered",
+              "detail": "Found in series 538288.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47420458820/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-04T20:51:29Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47420458820/attempts/1"
+        },
+        {
+          "time": "2026-12-04T20:51:37Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47420458820/attempts/1"
+        }
+      ]
+    }
+  ]
 }
