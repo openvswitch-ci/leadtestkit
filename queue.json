@@ -34,7 +34,7 @@
             "name": "Anil Kaushik",
             "email": "anilkaushikwireless@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "9cf5213ba1ebbb152b399b5486d64027d6d4096e",
           "pushed": "2026-12-06T04:29:31Z",
           "runs": [
@@ -260,6 +260,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.538426.2359336.github-robot-build-and-test.final.1796531353.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47609121508/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47608471389/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:58:40Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47610311311/attempts/1"
             }
           ]
         },
