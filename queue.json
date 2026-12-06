@@ -1,4 +1,178 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538426,
+      "name": "netdev-native-tnl: Fix GTP-U decap with extension headers.",
+      "version": 2,
+      "date": "2026-12-06T04:25:53+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538426",
+      "submitter": {
+        "name": "Anil Kaushik",
+        "email": "anilkaushikwireless@gmail.com"
+      },
+      "total": 2,
+      "cover_id": 2359334,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "05e53b9dbffd43a4758332ff0e52652d155d6572",
+        "why": "default"
+      },
+      "branch": "series_538426",
+      "discovered": "2026-12-06T04:29:06Z",
+      "started": "2026-12-06T04:29:13Z",
+      "patches": [
+        {
+          "id": 2359336,
+          "number": 1,
+          "name": "[ovs-dev,v2,1/2] netdev-native-tnl: Check GTP-U header length on pop.",
+          "msgid": "<20261206042555.295408-2-anilkaushikwireless@gmail.com>",
+          "subject": "[ovs-dev] [PATCH v2 1/2] netdev-native-tnl: Check GTP-U header length on pop.",
+          "sender": {
+            "name": "Anil Kaushik",
+            "email": "anilkaushikwireless@gmail.com"
+          },
+          "status": "pushed",
+          "sha": "9cf5213ba1ebbb152b399b5486d64027d6d4096e",
+          "pushed": "2026-12-06T04:29:31Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-06T04:29:31Z",
+              "completed": "2026-12-06T04:29:31Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538426.2359336.apply-robot.final.1796531353.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538426-2359336-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-06T04:29:35Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-06T04:29:12Z",
+              "action": "discovered",
+              "detail": "Found in series 538426.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:29:31Z",
+              "action": "applied",
+              "detail": "Commit 9cf5213ba1ebbb152b399b5486d64027d6d4096e on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:29:33Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538426 to 9cf5213ba1ebbb152b399b5486d64027d6d4096e.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:29:35Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 9cf5213ba1ebbb152b399b5486d64027d6d4096e (request 538426-2359336-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:29:36Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538426.2359336.apply-robot.final.1796531353.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2359335,
+          "number": 2,
+          "name": "[ovs-dev,v2,2/2] netdev-native-tnl: Fix GTP-U decap with extension headers.",
+          "msgid": "<20261206042555.295408-3-anilkaushikwireless@gmail.com>",
+          "subject": "[ovs-dev] [PATCH v2 2/2] netdev-native-tnl: Fix GTP-U decap with extension headers.",
+          "sender": {
+            "name": "Anil Kaushik",
+            "email": "anilkaushikwireless@gmail.com"
+          },
+          "status": "applied",
+          "sha": "4e10c9488993496a02e3c9a2f9082bd5940e15c1",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-06T04:29:31Z",
+              "completed": "2026-12-06T04:29:31Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538426.2359335.apply-robot.final.1796531353.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-06T04:29:12Z",
+              "action": "discovered",
+              "detail": "Found in series 538426.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:29:31Z",
+              "action": "applied",
+              "detail": "Commit 4e10c9488993496a02e3c9a2f9082bd5940e15c1 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:29:37Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538426.2359335.apply-robot.final.1796531353.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-06T04:29:06Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+        },
+        {
+          "time": "2026-12-06T04:29:12Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+        },
+        {
+          "time": "2026-12-06T04:29:29Z",
+          "action": "base-selected",
+          "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47607889754/attempts/1"
+        }
+      ]
+    }
+  ]
 }
