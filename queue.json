@@ -226,6 +226,18 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.538426.2359336.github-robot-freebsd-build-and-test.final.1796531353.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47609121508/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47608471352/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:44:09Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061678.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47609121508/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:44:35Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061680.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47609121508/attempts/1"
             }
           ]
         },
@@ -424,6 +436,18 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.538426.2359335.github-robot-freebsd-build-and-test.final.1796531353.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47609121508/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47608761349/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:44:21Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061679.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47609121508/attempts/1"
+            },
+            {
+              "time": "2026-12-06T04:44:46Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061683.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47609121508/attempts/1"
             }
           ]
         }
