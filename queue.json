@@ -1,4 +1,58 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538433,
+      "name": "[ovs-dev,net-next,v2] net: openvswitch: read timeout identities with rcu_access_pointer()",
+      "version": 2,
+      "date": "2026-12-06T08:05:10+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538433",
+      "submitter": {
+        "name": "Kyuwon Cho",
+        "email": "kyuwon.cho@skku.edu"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-06T08:06:24Z",
+      "finished": "2026-12-06T08:06:24Z",
+      "patches": [
+        {
+          "id": 2359348,
+          "number": 1,
+          "name": "[ovs-dev,net-next,v2] net: openvswitch: read timeout identities with rcu_access_pointer()",
+          "msgid": "<179654229702.483753.11741678047883542912@skku.edu>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-06T08:06:32Z",
+              "action": "discovered",
+              "detail": "Found in series 538433.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47624984125/attempts/1"
+            },
+            {
+              "time": "2026-12-06T08:06:32Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47624984125/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-06T08:06:24Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47624984125/attempts/1"
+        },
+        {
+          "time": "2026-12-06T08:06:32Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47624984125/attempts/1"
+        }
+      ]
+    }
+  ]
 }
