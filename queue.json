@@ -33,7 +33,7 @@
             "name": "Salem Sol",
             "email": "salems@nvidia.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "07e5b7bffd8dd56d1adc3f05df53791254deb4aa",
           "pushed": "2026-12-07T14:43:00Z",
           "runs": [
@@ -264,6 +264,12 @@
               "time": "2026-12-07T15:12:57Z",
               "action": "check-posted",
               "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061718.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47850127663/attempts/1"
+            },
+            {
+              "time": "2026-12-07T15:16:05Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47850127663/attempts/1"
             }
           ]
