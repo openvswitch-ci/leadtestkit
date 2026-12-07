@@ -473,8 +473,9 @@
             "name": "Aaron Conole",
             "email": "aconole@ovn.org"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "becada87f3a07b9516e2f35f489716de3a8545b5",
+          "pushed": "2026-12-07T22:23:56Z",
           "runs": [
             {
               "kind": "apply",
@@ -492,6 +493,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538783-2360489-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-07T22:24:00Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -518,6 +530,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061736.html",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47930562473/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:23:58Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538783 to becada87f3a07b9516e2f35f489716de3a8545b5.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47933339557/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:24:00Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit becada87f3a07b9516e2f35f489716de3a8545b5 (request 538783-2360489-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47933339557/attempts/1"
             }
           ]
         },
