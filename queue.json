@@ -34,7 +34,7 @@
             "name": "Ihar Hrachyshka",
             "email": "ihar.hrachyshka@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "cf8005c252f8b5bcbca04fb473db82664dff8df2",
           "pushed": "2026-12-07T00:26:33Z",
           "runs": [
@@ -266,6 +266,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.538514.2359539.github-robot-build-and-test.final.1796603162.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47725259701/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47722419798/attempts/1"
+            },
+            {
+              "time": "2026-12-07T01:08:40Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47725259701/attempts/1"
             }
           ]
         },
