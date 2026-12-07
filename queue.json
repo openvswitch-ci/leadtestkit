@@ -37,7 +37,6 @@
           "status": "pushed",
           "sha": "87efd44205d83cba40e2654cd67668c461e06424",
           "pushed": "2026-12-07T21:58:06Z",
-          "comments_pending": true,
           "runs": [
             {
               "kind": "apply",
@@ -249,7 +248,6 @@
           "status": "pushed",
           "sha": "31bca265a252d8fb8d255025d10a666b6b6ea024",
           "pushed": "2026-12-07T22:01:35Z",
-          "comments_pending": true,
           "runs": [
             {
               "kind": "apply",
@@ -447,7 +445,6 @@
           },
           "status": "applied",
           "sha": "becada87f3a07b9516e2f35f489716de3a8545b5",
-          "comments_pending": true,
           "runs": [
             {
               "kind": "apply",
@@ -500,7 +497,6 @@
           },
           "status": "applied",
           "sha": "e5ee3e3c5e4d887b41cce924d19aa81f4ceae36b",
-          "comments_pending": true,
           "runs": [
             {
               "kind": "apply",
