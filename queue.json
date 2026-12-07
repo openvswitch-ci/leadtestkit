@@ -1,4 +1,282 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538783,
+      "name": "conntrack: Use a cryptographic PRNG for conntrack hashing.",
+      "version": 6,
+      "date": "2026-12-07T21:56:52+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538783",
+      "submitter": {
+        "name": "Aaron Conole",
+        "email": "aconole@ovn.org"
+      },
+      "total": 4,
+      "cover_id": 2360486,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "05e53b9dbffd43a4758332ff0e52652d155d6572",
+        "why": "default"
+      },
+      "branch": "series_538783",
+      "discovered": "2026-12-07T21:57:24Z",
+      "started": "2026-12-07T21:57:30Z",
+      "patches": [
+        {
+          "id": 2360487,
+          "number": 1,
+          "name": "[ovs-dev,v6,1/4] byte-order: Add le32 conversion routines.",
+          "msgid": "<20261207215656.3675080-2-aconole@ovn.org>",
+          "subject": "[ovs-dev] [PATCH v6 1/4] byte-order: Add le32 conversion routines.",
+          "sender": {
+            "name": "Aaron Conole",
+            "email": "aconole@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "87efd44205d83cba40e2654cd67668c461e06424",
+          "pushed": "2026-12-07T21:58:06Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-07T21:58:06Z",
+              "completed": "2026-12-07T21:58:06Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538783.2360487.apply-robot.final.1796680650.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538783-2360487-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-07T21:58:10Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-07T21:57:30Z",
+              "action": "discovered",
+              "detail": "Found in series 538783.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:06Z",
+              "action": "applied",
+              "detail": "Commit 87efd44205d83cba40e2654cd67668c461e06424 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:08Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538783 to 87efd44205d83cba40e2654cd67668c461e06424.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:10Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 87efd44205d83cba40e2654cd67668c461e06424 (request 538783-2360487-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:10Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538783.2360487.apply-robot.final.1796680650.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2360490,
+          "number": 2,
+          "name": "[ovs-dev,v6,2/4] random: Implement a ChaCha20 based CSPRNG.",
+          "msgid": "<20261207215656.3675080-3-aconole@ovn.org>",
+          "subject": "[ovs-dev] [PATCH v6 2/4] random: Implement a ChaCha20 based CSPRNG.",
+          "sender": {
+            "name": "Aaron Conole",
+            "email": "aconole@ovn.org"
+          },
+          "status": "applied",
+          "sha": "31bca265a252d8fb8d255025d10a666b6b6ea024",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-07T21:58:06Z",
+              "completed": "2026-12-07T21:58:06Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538783.2360490.apply-robot.final.1796680650.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-07T21:57:30Z",
+              "action": "discovered",
+              "detail": "Found in series 538783.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:06Z",
+              "action": "applied",
+              "detail": "Commit 31bca265a252d8fb8d255025d10a666b6b6ea024 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:12Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538783.2360490.apply-robot.final.1796680650.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2360489,
+          "number": 3,
+          "name": "[ovs-dev,v6,3/4] random: Provide OpenSSL EVP cipher as a CSPRNG source.",
+          "msgid": "<20261207215656.3675080-4-aconole@ovn.org>",
+          "subject": "[ovs-dev] [PATCH v6 3/4] random: Provide OpenSSL EVP cipher as a CSPRNG source.",
+          "sender": {
+            "name": "Aaron Conole",
+            "email": "aconole@ovn.org"
+          },
+          "status": "applied",
+          "sha": "becada87f3a07b9516e2f35f489716de3a8545b5",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-07T21:58:06Z",
+              "completed": "2026-12-07T21:58:06Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538783.2360489.apply-robot.final.1796680650.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-07T21:57:30Z",
+              "action": "discovered",
+              "detail": "Found in series 538783.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:06Z",
+              "action": "applied",
+              "detail": "Commit becada87f3a07b9516e2f35f489716de3a8545b5 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:12Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538783.2360489.apply-robot.final.1796680650.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2360488,
+          "number": 4,
+          "name": "[ovs-dev,v6,4/4] conntrack: Use a cryptographic PRNG for conntrack hashing.",
+          "msgid": "<20261207215656.3675080-5-aconole@ovn.org>",
+          "subject": "[ovs-dev] [PATCH v6 4/4] conntrack: Use a cryptographic PRNG for conntrack hashing.",
+          "sender": {
+            "name": "Aaron Conole",
+            "email": "aconole@ovn.org"
+          },
+          "status": "applied",
+          "sha": "e5ee3e3c5e4d887b41cce924d19aa81f4ceae36b",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-07T21:58:06Z",
+              "completed": "2026-12-07T21:58:06Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538783.2360488.apply-robot.final.1796680650.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-07T21:57:30Z",
+              "action": "discovered",
+              "detail": "Found in series 538783.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:06Z",
+              "action": "applied",
+              "detail": "Commit e5ee3e3c5e4d887b41cce924d19aa81f4ceae36b on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:13Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538783.2360488.apply-robot.final.1796680650.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-07T21:57:24Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+        },
+        {
+          "time": "2026-12-07T21:57:30Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 4 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+        },
+        {
+          "time": "2026-12-07T21:58:04Z",
+          "action": "base-selected",
+          "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+        }
+      ]
+    }
+  ]
 }
