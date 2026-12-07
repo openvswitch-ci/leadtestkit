@@ -471,8 +471,9 @@
             "name": "Ihar Hrachyshka",
             "email": "ihar.hrachyshka@gmail.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "2736343871bbf92c092b7d2303ad6dda01e5c432",
+          "pushed": "2026-12-07T00:34:01Z",
           "runs": [
             {
               "kind": "apply",
@@ -490,6 +491,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538514-2359541-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-07T00:34:04Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -509,6 +521,18 @@
               "time": "2026-12-07T00:26:43Z",
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538514.2359541.apply-robot.final.1796603162.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47721959179/attempts/1"
+            },
+            {
+              "time": "2026-12-07T00:34:02Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538514 to 2736343871bbf92c092b7d2303ad6dda01e5c432.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47721959179/attempts/1"
+            },
+            {
+              "time": "2026-12-07T00:34:04Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 2736343871bbf92c092b7d2303ad6dda01e5c432 (request 538514-2359541-leadtest-checkpatch-1).",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47721959179/attempts/1"
             }
           ]
