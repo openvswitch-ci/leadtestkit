@@ -97,6 +97,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538783.2360487.apply-robot.final.1796680650.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:58:28Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061735.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47927761648/attempts/1"
             }
           ]
         },
