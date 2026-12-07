@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538513,
+      "name": "[ovs-dev] tests: Pause revalidation in the fragment reassembly test.",
+      "version": 1,
+      "date": "2026-12-07T00:05:19+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538513",
+      "submitter": {
+        "name": "Ihar Hrachyshka",
+        "email": "ihar.hrachyshka@gmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-07T00:08:35Z",
+      "patches": [
+        {
+          "id": 2359538,
+          "number": 1,
+          "name": "[ovs-dev] tests: Pause revalidation in the fragment reassembly test.",
+          "msgid": "<20261207000519.48878-1-ihar.hrachyshka@gmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-07T00:08:41Z",
+              "action": "discovered",
+              "detail": "Found in series 538513.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47718779863/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-07T00:08:35Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47718779863/attempts/1"
+        },
+        {
+          "time": "2026-12-07T00:08:41Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47718779863/attempts/1"
+        }
+      ]
+    }
+  ]
 }
