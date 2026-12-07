@@ -794,21 +794,90 @@
       },
       "total": 2,
       "cover_id": 2360508,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "05e53b9dbffd43a4758332ff0e52652d155d6572",
+        "why": "default"
+      },
+      "branch": "series_538787",
       "discovered": "2026-12-07T22:33:41Z",
+      "started": "2026-12-07T22:38:09Z",
       "patches": [
         {
           "id": 2360509,
           "number": 1,
           "name": "[ovs-dev,1/2] ovs-monitor-ipsec: Don't allow updown scripts as custom options.",
           "msgid": "<20261207223232.361298-2-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH 1/2] ovs-monitor-ipsec: Don't allow updown scripts as custom options.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "b9dffda3d2f7fad876e286594dd939800599edb4",
+          "pushed": "2026-12-07T22:38:24Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-07T22:38:24Z",
+              "completed": "2026-12-07T22:38:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538787.2360509.apply-robot.final.1796683089.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538787-2360509-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-07T22:38:28Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-07T22:33:47Z",
               "action": "discovered",
               "detail": "Found in series 538787.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47933339557/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:38:24Z",
+              "action": "applied",
+              "detail": "Commit b9dffda3d2f7fad876e286594dd939800599edb4 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47936030575/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:38:26Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538787 to b9dffda3d2f7fad876e286594dd939800599edb4.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47936030575/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:38:28Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit b9dffda3d2f7fad876e286594dd939800599edb4 (request 538787-2360509-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47936030575/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:38:29Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538787.2360509.apply-robot.final.1796683089.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47936030575/attempts/1"
             }
           ]
         },
@@ -817,13 +886,50 @@
           "number": 2,
           "name": "[ovs-dev,2/2] ovs-monitor-ipsec: Fix crashes on unreadable remote_cert.",
           "msgid": "<20261207223232.361298-3-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH 2/2] ovs-monitor-ipsec: Fix crashes on unreadable remote_cert.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "0a09cd74b54baf6ff4610b6ece8c7484e7a110a0",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-07T22:38:24Z",
+              "completed": "2026-12-07T22:38:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538787.2360510.apply-robot.final.1796683089.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-07T22:33:47Z",
               "action": "discovered",
               "detail": "Found in series 538787.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47933339557/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:38:24Z",
+              "action": "applied",
+              "detail": "Commit 0a09cd74b54baf6ff4610b6ece8c7484e7a110a0 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47936030575/attempts/1"
+            },
+            {
+              "time": "2026-12-07T22:38:31Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538787.2360510.apply-robot.final.1796683089.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47936030575/attempts/1"
             }
           ]
         }
@@ -840,6 +946,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 2 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47933339557/attempts/1"
+        },
+        {
+          "time": "2026-12-07T22:38:22Z",
+          "action": "base-selected",
+          "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47936030575/attempts/1"
         }
       ]
     }
