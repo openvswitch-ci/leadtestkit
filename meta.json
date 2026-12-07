@@ -8,13 +8,13 @@
   },
   "tools_synced": "2026-12-05T00:23:50Z",
   "events": {
-    "series-completed": 5476313
+    "series-completed": 5476333
   },
   "archives": {
     "dev": {
       "last_month": "2026-12",
       "months": {
-        "2026-December": 438866,
+        "2026-December": 438869,
         "2026-November": 438644,
         "2026-October": 437547
       }
