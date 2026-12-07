@@ -36,7 +36,7 @@
           "status": "pushed",
           "sha": "bd25f2bead33a9f5cb797364e7948554e59d29bd",
           "pushed": "2026-12-07T10:27:05Z",
-          "comments_pending": true,
+          "comments_seen": 3803281,
           "runs": [
             {
               "kind": "apply",
