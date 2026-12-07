@@ -33,7 +33,7 @@
             "name": "m.dmitrichenko222---",
             "email": "m.dmitrichenko222@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "bd25f2bead33a9f5cb797364e7948554e59d29bd",
           "pushed": "2026-12-07T10:27:05Z",
           "comments_seen": 3803281,
@@ -260,6 +260,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.538602.2359765.github-robot-build-and-test.final.1796639218.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47804431127/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/47800280291/attempts/1"
+            },
+            {
+              "time": "2026-12-07T10:56:06Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47804431127/attempts/1"
             }
           ]
         }
