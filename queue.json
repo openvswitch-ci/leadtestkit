@@ -213,6 +213,18 @@
               "detail": "Sent pending email for github-robot: FreeBSD Build and Test (pending). Message-ID: <leadtest.538953.2360946.github-robot-freebsd-build-and-test.pending.1796740284.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48080627309/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48082453476/attempts/1"
+            },
+            {
+              "time": "2026-12-08T14:38:25Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061838.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
+            },
+            {
+              "time": "2026-12-08T14:38:36Z",
+              "action": "check-posted",
+              "detail": "warning check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061839.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
             }
           ]
         }
@@ -235,59 +247,6 @@
           "action": "base-selected",
           "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48080627309/attempts/1"
-        }
-      ]
-    },
-    {
-      "id": 538954,
-      "name": "[ovs-dev,net-next] openvswitch: give the CT limit exit helpers their real pointer type",
-      "version": 1,
-      "date": "2026-12-08T14:36:39+11:00",
-      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538954",
-      "submitter": {
-        "name": "Yuqi Xu",
-        "email": "xuyuqiabc@gmail.com"
-      },
-      "total": 1,
-      "status": "skipped",
-      "reason": "kernel patch",
-      "discovered": "2026-12-08T14:37:46Z",
-      "finished": "2026-12-08T14:37:52Z",
-      "patches": [
-        {
-          "id": 2360947,
-          "number": 1,
-          "name": "[ovs-dev,net-next] openvswitch: give the CT limit exit helpers their real pointer type",
-          "msgid": "<20261208223639.82501-1-xuyuqiabc@gmail.com>",
-          "status": "skipped",
-          "decisions": [
-            {
-              "time": "2026-12-08T14:37:58Z",
-              "action": "discovered",
-              "detail": "Found in series 538954.",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
-            },
-            {
-              "time": "2026-12-08T14:37:58Z",
-              "action": "skipped",
-              "detail": "Series skipped: kernel patch",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
-            }
-          ]
-        }
-      ],
-      "decisions": [
-        {
-          "time": "2026-12-08T14:37:46Z",
-          "action": "discovered",
-          "detail": "Found in Patchwork.",
-          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
-        },
-        {
-          "time": "2026-12-08T14:37:58Z",
-          "action": "skipped",
-          "detail": "kernel patch",
-          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
         }
       ]
     }

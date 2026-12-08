@@ -8421,6 +8421,7 @@
           "status": "done",
           "sha": "d2f91ad69da2b103d8a3fd10e1c2efc1330f2022",
           "pushed": "2026-12-04T15:46:39Z",
+          "comments_seen": 3804231,
           "runs": [
             {
               "kind": "apply",
@@ -13300,6 +13301,59 @@
           "action": "skipped",
           "detail": "kernel patch",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48058962239/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 538954,
+      "name": "[ovs-dev,net-next] openvswitch: give the CT limit exit helpers their real pointer type",
+      "version": 1,
+      "date": "2026-12-08T14:36:39+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538954",
+      "submitter": {
+        "name": "Yuqi Xu",
+        "email": "xuyuqiabc@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-08T14:37:46Z",
+      "finished": "2026-12-08T14:37:52Z",
+      "patches": [
+        {
+          "id": 2360947,
+          "number": 1,
+          "name": "[ovs-dev,net-next] openvswitch: give the CT limit exit helpers their real pointer type",
+          "msgid": "<20261208223639.82501-1-xuyuqiabc@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-08T14:37:58Z",
+              "action": "discovered",
+              "detail": "Found in series 538954.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
+            },
+            {
+              "time": "2026-12-08T14:37:58Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-08T14:37:46Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
+        },
+        {
+          "time": "2026-12-08T14:37:58Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48083605205/attempts/1"
         }
       ]
     }
