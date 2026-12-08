@@ -287,6 +287,12 @@
               "action": "recheck-started",
               "detail": "1 reruns accepted; 0 workflows queued for dispatch.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48053959473/attempts/1"
+            },
+            {
+              "time": "2026-12-08T11:53:13Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061835.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48053959473/attempts/1"
             }
           ]
         }
