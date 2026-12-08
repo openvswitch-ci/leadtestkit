@@ -88,8 +88,11 @@
               "id": 48082453489,
               "attempt": 2,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48082453489",
-              "status": "in_progress",
-              "updated": "2026-12-08T15:14:21Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-08T15:29:26Z",
+              "completed": "2026-12-08T15:29:26Z",
               "min_attempt": 1,
               "auto_reruns": 1,
               "pending": {
@@ -97,8 +100,13 @@
                 "email": "sent",
                 "message_id": "<leadtest.538953.2360946.github-robot-build-and-test.pending.1796740284.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538953.2360946.github-robot-build-and-test.final.1796740284.2@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -282,6 +290,20 @@
               "action": "workflow-updated",
               "detail": "Build and Test run 48082453489, attempt 2: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48089644568/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48082453489/attempts/2"
+            },
+            {
+              "time": "2026-12-08T15:29:26Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 48082453489, attempt 2: completed: success.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48092736020/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48082453489/attempts/2"
+            },
+            {
+              "time": "2026-12-08T15:29:29Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.538953.2360946.github-robot-build-and-test.final.1796740284.2@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48092736020/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48082453489/attempts/2"
             }
           ]
