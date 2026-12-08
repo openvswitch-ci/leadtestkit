@@ -1,4 +1,125 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 538905,
+      "name": "[ovs-dev] docs: Note that we do not have or endorse any bug bounty program.",
+      "version": 1,
+      "date": "2026-12-08T11:09:29+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538905",
+      "submitter": {
+        "name": "Ilya Maximets",
+        "email": "i.maximets@ovn.org"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "05e53b9dbffd43a4758332ff0e52652d155d6572",
+        "why": "default"
+      },
+      "branch": "series_538905",
+      "discovered": "2026-12-08T11:12:19Z",
+      "started": "2026-12-08T11:12:35Z",
+      "patches": [
+        {
+          "id": 2360805,
+          "number": 1,
+          "name": "[ovs-dev] docs: Note that we do not have or endorse any bug bounty program.",
+          "msgid": "<20261208110933.767440-1-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH] docs: Note that we do not have or endorse any bug bounty program.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "e03f9d1a0aad8be703a8544e3426cfa59680eb31",
+          "pushed": "2026-12-08T11:12:43Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (05e53b9dbffd).",
+              "updated": "2026-12-08T11:12:43Z",
+              "completed": "2026-12-08T11:12:43Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538905.2360805.apply-robot.final.1796728355.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538905-2360805-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-08T11:12:46Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-08T11:12:35Z",
+              "action": "discovered",
+              "detail": "Found in series 538905.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+            },
+            {
+              "time": "2026-12-08T11:12:43Z",
+              "action": "applied",
+              "detail": "Commit e03f9d1a0aad8be703a8544e3426cfa59680eb31 on base main (05e53b9dbffd43a4758332ff0e52652d155d6572).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+            },
+            {
+              "time": "2026-12-08T11:12:44Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538905 to e03f9d1a0aad8be703a8544e3426cfa59680eb31.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+            },
+            {
+              "time": "2026-12-08T11:12:46Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit e03f9d1a0aad8be703a8544e3426cfa59680eb31 (request 538905-2360805-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+            },
+            {
+              "time": "2026-12-08T11:12:47Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538905.2360805.apply-robot.final.1796728355.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-08T11:12:19Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+        },
+        {
+          "time": "2026-12-08T11:12:35Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+        },
+        {
+          "time": "2026-12-08T11:12:41Z",
+          "action": "base-selected",
+          "detail": "main at 05e53b9dbffd43a4758332ff0e52652d155d6572: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48046599399/attempts/1"
+        }
+      ]
+    }
+  ]
 }
