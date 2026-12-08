@@ -12808,6 +12808,59 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47948500300/attempts/1"
         }
       ]
+    },
+    {
+      "id": 538821,
+      "name": "[ovs-dev,net] openvswitch: unlink GSO segments before freeing them",
+      "version": 1,
+      "date": "2026-12-08T02:26:26+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538821",
+      "submitter": {
+        "name": "Lin Jiapeng",
+        "email": "ljp1205831794@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-08T02:29:12Z",
+      "finished": "2026-12-08T02:29:12Z",
+      "patches": [
+        {
+          "id": 2360597,
+          "number": 1,
+          "name": "[ovs-dev,net] openvswitch: unlink GSO segments before freeing them",
+          "msgid": "<20261208022724.7530-1-ljp1205831794@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-08T02:29:18Z",
+              "action": "discovered",
+              "detail": "Found in series 538821.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47970267516/attempts/1"
+            },
+            {
+              "time": "2026-12-08T02:29:18Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47970267516/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-08T02:29:12Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47970267516/attempts/1"
+        },
+        {
+          "time": "2026-12-08T02:29:18Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/47970267516/attempts/1"
+        }
+      ]
     }
   ]
 }
