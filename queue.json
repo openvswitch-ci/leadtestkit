@@ -33,7 +33,7 @@
             "name": "David Marchand",
             "email": "david.marchand@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "0e84b77adad92fb69823572486c28d8d825a7ee5",
           "pushed": "2026-12-08T14:31:35Z",
           "comments_seen": 3804265,
@@ -305,6 +305,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.538953.2360946.github-robot-build-and-test.final.1796740284.2@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48092736020/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48082453489/attempts/2"
+            },
+            {
+              "time": "2026-12-08T15:32:54Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48092736020/attempts/1"
             }
           ]
         }
