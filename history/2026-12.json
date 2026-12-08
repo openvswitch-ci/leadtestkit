@@ -13207,6 +13207,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48056411786/attempts/1"
+            },
+            {
+              "time": "2026-12-08T12:23:13Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061837.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48058962239/attempts/1"
             }
           ]
         }
@@ -13241,6 +13247,59 @@
           "action": "done",
           "detail": "All patches and reports are complete.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48056411786/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 538923,
+      "name": "[ovs-dev,net] openvswitch: keep CT limit pointer type in teardown",
+      "version": 1,
+      "date": "2026-12-08T12:21:12+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=538923",
+      "submitter": {
+        "name": "Yuqi Xu",
+        "email": "xuyuqiabc@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-08T12:22:47Z",
+      "finished": "2026-12-08T12:22:54Z",
+      "patches": [
+        {
+          "id": 2360845,
+          "number": 1,
+          "name": "[ovs-dev,net] openvswitch: keep CT limit pointer type in teardown",
+          "msgid": "<20261208202112.54949-1-xuyuqiabc@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-08T12:22:59Z",
+              "action": "discovered",
+              "detail": "Found in series 538923.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48058962239/attempts/1"
+            },
+            {
+              "time": "2026-12-08T12:22:59Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48058962239/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-08T12:22:47Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48058962239/attempts/1"
+        },
+        {
+          "time": "2026-12-08T12:22:59Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48058962239/attempts/1"
         }
       ]
     }
