@@ -1,4 +1,125 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 539316,
+      "name": "[ovs-dev,v2] checkpatch: Fix sign-off checks for quoted or encoded authors.",
+      "version": 2,
+      "date": "2026-12-09T22:41:35+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539316",
+      "submitter": {
+        "name": "Aeliton G. Silva",
+        "email": "aeliton.silva@magalu.cloud"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "4651f6b769a32e5572938775f459fbca3277126d",
+        "why": "default"
+      },
+      "branch": "series_539316",
+      "discovered": "2026-12-09T22:44:08Z",
+      "started": "2026-12-09T22:44:14Z",
+      "patches": [
+        {
+          "id": 2362132,
+          "number": 1,
+          "name": "[ovs-dev,v2] checkpatch: Fix sign-off checks for quoted or encoded authors.",
+          "msgid": "<20261209224139.455701-1-aeliton.silva@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH v2] checkpatch: Fix sign-off checks for quoted or encoded authors.",
+          "sender": {
+            "name": "Aeliton G. Silva",
+            "email": "aeliton.silva@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "bbbff000668bfc0f305e4ff90fe6451101080a55",
+          "pushed": "2026-12-09T22:44:22Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (4651f6b769a3).",
+              "updated": "2026-12-09T22:44:22Z",
+              "completed": "2026-12-09T22:44:22Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539316.2362132.apply-robot.final.1796856254.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539316-2362132-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-09T22:44:25Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-09T22:44:14Z",
+              "action": "discovered",
+              "detail": "Found in series 539316.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+            },
+            {
+              "time": "2026-12-09T22:44:22Z",
+              "action": "applied",
+              "detail": "Commit bbbff000668bfc0f305e4ff90fe6451101080a55 on base main (4651f6b769a32e5572938775f459fbca3277126d).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+            },
+            {
+              "time": "2026-12-09T22:44:23Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539316 to bbbff000668bfc0f305e4ff90fe6451101080a55.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+            },
+            {
+              "time": "2026-12-09T22:44:25Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit bbbff000668bfc0f305e4ff90fe6451101080a55 (request 539316-2362132-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+            },
+            {
+              "time": "2026-12-09T22:44:26Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539316.2362132.apply-robot.final.1796856254.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-09T22:44:08Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+        },
+        {
+          "time": "2026-12-09T22:44:14Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+        },
+        {
+          "time": "2026-12-09T22:44:20Z",
+          "action": "base-selected",
+          "detail": "main at 4651f6b769a32e5572938775f459fbca3277126d: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48422179681/attempts/1"
+        }
+      ]
+    }
+  ]
 }
