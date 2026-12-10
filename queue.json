@@ -3,7 +3,7 @@
   "series": [
     {
       "id": 539417,
-      "name": "",
+      "name": "[ovs-dev,v3,1/2] ofproto-dpif-upcall: Use a stub buffer for flow get.",
       "version": 3,
       "date": "2026-12-10T10:17:41+11:00",
       "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539417",
@@ -12,10 +12,146 @@
         "email": "loke@tehhobbit.net"
       },
       "total": 2,
-      "status": "new",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "4651f6b769a32e5572938775f459fbca3277126d",
+        "why": "default"
+      },
+      "branch": "series_539417",
       "discovered": "2026-12-10T10:23:03Z",
-      "checked": "2026-12-10T10:23:03Z",
-      "patches": [],
+      "started": "2026-12-10T10:56:07Z",
+      "patches": [
+        {
+          "id": 2362370,
+          "number": 1,
+          "name": "[ovs-dev,v3,1/2] ofproto-dpif-upcall: Use a stub buffer for flow get.",
+          "msgid": "<20261210101727.815-1-loke@tehhobbit.net>",
+          "subject": "[ovs-dev] [PATCH v3 1/2] ofproto-dpif-upcall: Use a stub buffer for flow get.",
+          "sender": {
+            "name": "Loke Berne",
+            "email": "loke@tehhobbit.net"
+          },
+          "status": "pushed",
+          "sha": "fdc643e2363ccd89022f6fdee451df0545cf0c23",
+          "pushed": "2026-12-10T10:56:19Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (4651f6b769a3).",
+              "updated": "2026-12-10T10:56:19Z",
+              "completed": "2026-12-10T10:56:19Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539417.2362370.apply-robot.final.1796900167.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539417-2362370-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-10T10:56:23Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-10T10:56:06Z",
+              "action": "discovered",
+              "detail": "Found in series 539417.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            },
+            {
+              "time": "2026-12-10T10:56:19Z",
+              "action": "applied",
+              "detail": "Commit fdc643e2363ccd89022f6fdee451df0545cf0c23 on base main (4651f6b769a32e5572938775f459fbca3277126d).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            },
+            {
+              "time": "2026-12-10T10:56:21Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539417 to fdc643e2363ccd89022f6fdee451df0545cf0c23.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            },
+            {
+              "time": "2026-12-10T10:56:23Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit fdc643e2363ccd89022f6fdee451df0545cf0c23 (request 539417-2362370-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            },
+            {
+              "time": "2026-12-10T10:56:23Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539417.2362370.apply-robot.final.1796900167.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362366,
+          "number": 2,
+          "name": "[ovs-dev,v3,2/2] dpif-offload-tc: Fix buffer handling when translating tc flows.",
+          "msgid": "<20261210101727.815-2-loke@tehhobbit.net>",
+          "subject": "[ovs-dev] [PATCH v3 2/2] dpif-offload-tc: Fix buffer handling when translating tc flows.",
+          "sender": {
+            "name": "Loke Berne",
+            "email": "loke@tehhobbit.net"
+          },
+          "status": "applied",
+          "sha": "d00be36004b0355ae88085a1a619ba33e09db634",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (4651f6b769a3).",
+              "updated": "2026-12-10T10:56:19Z",
+              "completed": "2026-12-10T10:56:19Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539417.2362366.apply-robot.final.1796900167.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-10T10:56:06Z",
+              "action": "discovered",
+              "detail": "Found in series 539417.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            },
+            {
+              "time": "2026-12-10T10:56:19Z",
+              "action": "applied",
+              "detail": "Commit d00be36004b0355ae88085a1a619ba33e09db634 on base main (4651f6b769a32e5572938775f459fbca3277126d).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            },
+            {
+              "time": "2026-12-10T10:56:24Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539417.2362366.apply-robot.final.1796900167.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+            }
+          ]
+        }
+      ],
       "decisions": [
         {
           "time": "2026-12-10T10:23:03Z",
@@ -28,6 +164,18 @@
           "action": "incomplete",
           "detail": "Waiting for all 2 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48524301707/attempts/1"
+        },
+        {
+          "time": "2026-12-10T10:56:06Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
+        },
+        {
+          "time": "2026-12-10T10:56:17Z",
+          "action": "base-selected",
+          "detail": "main at 4651f6b769a32e5572938775f459fbca3277126d: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48529532152/attempts/1"
         }
       ]
     }
