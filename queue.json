@@ -358,7 +358,7 @@
             "name": "Loke Berne",
             "email": "loke@tehhobbit.net"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "d00be36004b0355ae88085a1a619ba33e09db634",
           "pushed": "2026-12-10T12:53:25Z",
           "comments_seen": 3805964,
@@ -664,6 +664,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.539417.2362366.github-robot-build-and-test.final.1796900167.2@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48552793561/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48530739020/attempts/2"
+            },
+            {
+              "time": "2026-12-10T13:12:50Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48552793561/attempts/1"
             }
           ]
         }
