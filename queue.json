@@ -460,6 +460,12 @@
               "detail": "Build and Test run 48530739020, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48532140016/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48530739020/attempts/1"
+            },
+            {
+              "time": "2026-12-10T11:23:19Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061922.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48534714569/attempts/1"
             }
           ]
         }
