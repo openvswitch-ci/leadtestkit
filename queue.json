@@ -12,21 +12,90 @@
         "email": "haleyb.dev@gmail.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "ed0a6829aeb3a195522c152389fa9e7859461ecd",
+        "why": "default"
+      },
+      "branch": "series_539534",
       "discovered": "2026-12-10T17:48:04Z",
+      "started": "2026-12-10T17:52:56Z",
       "patches": [
         {
           "id": 2362710,
           "number": 1,
           "name": "[ovs-dev] Create listen backlog constant and increase value.",
           "msgid": "<20261210174538.1217924-1-haleyb.dev@gmail.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH] Create listen backlog constant and increase value.",
+          "sender": {
+            "name": "Brian Haley",
+            "email": "haleyb.dev@gmail.com"
+          },
+          "status": "pushed",
+          "sha": "69ea128ac0813423bcb0b2b414788ce0b406047e",
+          "pushed": "2026-12-10T17:53:01Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-10T17:53:01Z",
+              "completed": "2026-12-10T17:53:01Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539534.2362710.apply-robot.final.1796925176.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539534-2362710-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-10T17:53:05Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-10T17:48:10Z",
               "action": "discovered",
               "detail": "Found in series 539534.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48606417183/attempts/1"
+            },
+            {
+              "time": "2026-12-10T17:53:01Z",
+              "action": "applied",
+              "detail": "Commit 69ea128ac0813423bcb0b2b414788ce0b406047e on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48609403608/attempts/1"
+            },
+            {
+              "time": "2026-12-10T17:53:03Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539534 to 69ea128ac0813423bcb0b2b414788ce0b406047e.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48609403608/attempts/1"
+            },
+            {
+              "time": "2026-12-10T17:53:05Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 69ea128ac0813423bcb0b2b414788ce0b406047e (request 539534-2362710-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48609403608/attempts/1"
+            },
+            {
+              "time": "2026-12-10T17:53:06Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539534.2362710.apply-robot.final.1796925176.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48609403608/attempts/1"
             }
           ]
         }
@@ -43,6 +112,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48606417183/attempts/1"
+        },
+        {
+          "time": "2026-12-10T17:52:59Z",
+          "action": "base-selected",
+          "detail": "main at ed0a6829aeb3a195522c152389fa9e7859461ecd: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48609403608/attempts/1"
         }
       ]
     }
