@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 539534,
+      "name": "[ovs-dev] Create listen backlog constant and increase value.",
+      "version": 1,
+      "date": "2026-12-10T17:45:38+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539534",
+      "submitter": {
+        "name": "Brian Haley",
+        "email": "haleyb.dev@gmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-10T17:48:04Z",
+      "patches": [
+        {
+          "id": 2362710,
+          "number": 1,
+          "name": "[ovs-dev] Create listen backlog constant and increase value.",
+          "msgid": "<20261210174538.1217924-1-haleyb.dev@gmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-10T17:48:10Z",
+              "action": "discovered",
+              "detail": "Found in series 539534.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48606417183/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-10T17:48:04Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48606417183/attempts/1"
+        },
+        {
+          "time": "2026-12-10T17:48:10Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48606417183/attempts/1"
+        }
+      ]
+    }
+  ]
 }
