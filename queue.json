@@ -1,4 +1,35 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 539417,
+      "name": "",
+      "version": 3,
+      "date": "2026-12-10T10:17:41+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539417",
+      "submitter": {
+        "name": "Loke Berne",
+        "email": "loke@tehhobbit.net"
+      },
+      "total": 2,
+      "status": "new",
+      "discovered": "2026-12-10T10:23:03Z",
+      "checked": "2026-12-10T10:23:03Z",
+      "patches": [],
+      "decisions": [
+        {
+          "time": "2026-12-10T10:23:03Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48524301707/attempts/1"
+        },
+        {
+          "time": "2026-12-10T10:23:09Z",
+          "action": "incomplete",
+          "detail": "Waiting for all 2 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48524301707/attempts/1"
+        }
+      ]
+    }
+  ]
 }
