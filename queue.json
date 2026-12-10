@@ -33,7 +33,7 @@
             "name": "Han Zhou",
             "email": "hzhou@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "f0b5706e5b0ceafd70f703a712b3c0ed5b446da2",
           "pushed": "2026-12-10T01:13:37Z",
           "runs": [
@@ -273,6 +273,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Han Zhou\" <hzhou@ovn.org>. Message-ID: <leadtest.539329.2362162.github-robot-build-and-test.reply.1796865210.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48449913673/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48446593049/attempts/1"
+            },
+            {
+              "time": "2026-12-10T01:44:47Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48449913673/attempts/1"
             }
           ]
         }
