@@ -461,6 +461,12 @@
               "detail": "Build and Test run 48766014260, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48765402517/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48766014260/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:04:27Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061997.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
             }
           ]
         },
@@ -673,6 +679,12 @@
               "detail": "Replied about github-robot: FreeBSD Build and Test (fail) to \"Loke Berne\" <loke@tehhobbit.net>. Message-ID: <leadtest.539665.2363116.github-robot-freebsd-build-and-test.reply.1796985436.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48768729217/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:04:38Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061998.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
             }
           ]
         }
