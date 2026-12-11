@@ -34,7 +34,7 @@
             "name": "Loke Berne",
             "email": "loke@tehhobbit.net"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "537c7edf9774cf08a4fc4f8d29a766c9153be71b",
           "pushed": "2026-12-11T10:37:41Z",
           "runs": [
@@ -266,6 +266,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.539665.2363114.github-robot-build-and-test.final.1796985436.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48765455294/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:11:00Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
             }
           ]
         },
@@ -736,6 +742,178 @@
           "action": "base-selected",
           "detail": "main at ed0a6829aeb3a195522c152389fa9e7859461ecd: default.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48764019650/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 539674,
+      "name": "[ovs-dev,v2,1/2] bfd: Check the destination IP of incoming BFD packets.",
+      "version": 2,
+      "date": "2026-12-11T11:08:51+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539674",
+      "submitter": {
+        "name": "Alexandra Rukomoinikova",
+        "email": "ARukomoinikova@k2.cloud"
+      },
+      "total": 2,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "ed0a6829aeb3a195522c152389fa9e7859461ecd",
+        "why": "default"
+      },
+      "branch": "series_539674",
+      "discovered": "2026-12-11T11:10:54Z",
+      "started": "2026-12-11T11:11:06Z",
+      "patches": [
+        {
+          "id": 2363128,
+          "number": 1,
+          "name": "[ovs-dev,v2,1/2] bfd: Check the destination IP of incoming BFD packets.",
+          "msgid": "<20261211110854.8095-1-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH v2 1/2] bfd: Check the destination IP of incoming BFD packets.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "pushed",
+          "sha": "74afae6f7660fc3603ea00e85e3e1eada28f2f55",
+          "pushed": "2026-12-11T11:11:15Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T11:11:15Z",
+              "completed": "2026-12-11T11:11:15Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539674.2363128.apply-robot.final.1796987466.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539674-2363128-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-11T11:11:19Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T11:10:59Z",
+              "action": "discovered",
+              "detail": "Found in series 539674.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:11:15Z",
+              "action": "applied",
+              "detail": "Commit 74afae6f7660fc3603ea00e85e3e1eada28f2f55 on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:11:17Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539674 to 74afae6f7660fc3603ea00e85e3e1eada28f2f55.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:11:19Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 74afae6f7660fc3603ea00e85e3e1eada28f2f55 (request 539674-2363128-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:11:19Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539674.2363128.apply-robot.final.1796987466.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363129,
+          "number": 2,
+          "name": "[ovs-dev,v2,2/2] bfd: Check tunnel key before UDP destination port.",
+          "msgid": "<20261211110854.8095-2-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH v2 2/2] bfd: Check tunnel key before UDP destination port.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "applied",
+          "sha": "91b99c11671553d0869d5b9da93a9f3f171169d2",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T11:11:15Z",
+              "completed": "2026-12-11T11:11:15Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539674.2363129.apply-robot.final.1796987466.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T11:10:59Z",
+              "action": "discovered",
+              "detail": "Found in series 539674.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:11:15Z",
+              "action": "applied",
+              "detail": "Commit 91b99c11671553d0869d5b9da93a9f3f171169d2 on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:11:20Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539674.2363129.apply-robot.final.1796987466.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-11T11:10:54Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+        },
+        {
+          "time": "2026-12-11T11:10:59Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
+        },
+        {
+          "time": "2026-12-11T11:11:13Z",
+          "action": "base-selected",
+          "detail": "main at ed0a6829aeb3a195522c152389fa9e7859461ecd: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48767780135/attempts/1"
         }
       ]
     }
