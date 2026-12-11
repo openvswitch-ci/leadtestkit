@@ -33,7 +33,7 @@
             "name": "Alexandra Rukomoinikova",
             "email": "ARukomoinikova@k2.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "74afae6f7660fc3603ea00e85e3e1eada28f2f55",
           "pushed": "2026-12-11T11:11:15Z",
           "runs": [
@@ -281,6 +281,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Alexandra Rukomoinikova\" <ARukomoinikova@k2.cloud>. Message-ID: <leadtest.539674.2363128.github-robot-build-and-test.reply.1796987466.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48774788090/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48770721875/attempts/1"
+            },
+            {
+              "time": "2026-12-11T11:50:00Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48774788090/attempts/1"
             }
           ]
         },
