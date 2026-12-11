@@ -467,8 +467,9 @@
             "name": "Loke Berne",
             "email": "loke@tehhobbit.net"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "d3259ad5c635e521ee21d4cf1c0fc3e84bc89aa7",
+          "pushed": "2026-12-11T10:59:09Z",
           "runs": [
             {
               "kind": "apply",
@@ -486,6 +487,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539665-2363116-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-11T10:59:12Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -511,6 +523,18 @@
               "time": "2026-12-11T10:52:14Z",
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061989.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48765402517/attempts/1"
+            },
+            {
+              "time": "2026-12-11T10:59:10Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539665 to d3259ad5c635e521ee21d4cf1c0fc3e84bc89aa7.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48765402517/attempts/1"
+            },
+            {
+              "time": "2026-12-11T10:59:12Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit d3259ad5c635e521ee21d4cf1c0fc3e84bc89aa7 (request 539665-2363116-leadtest-checkpatch-1).",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48765402517/attempts/1"
             }
           ]
