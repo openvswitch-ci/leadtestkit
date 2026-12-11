@@ -725,8 +725,9 @@
             "name": "Ilya Maximets",
             "email": "i.maximets@ovn.org"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "f39da868a794c030c9f76141f44976d1afd0ab4c",
+          "pushed": "2026-12-11T01:04:30Z",
           "runs": [
             {
               "kind": "apply",
@@ -744,6 +745,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539580-2362900-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-11T01:04:33Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -770,6 +782,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061946.html",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48683193937/attempts/1"
+            },
+            {
+              "time": "2026-12-11T01:04:32Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539580 to f39da868a794c030c9f76141f44976d1afd0ab4c.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48685369431/attempts/1"
+            },
+            {
+              "time": "2026-12-11T01:04:33Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit f39da868a794c030c9f76141f44976d1afd0ab4c (request 539580-2362900-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48685369431/attempts/1"
             }
           ]
         },
