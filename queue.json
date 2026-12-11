@@ -1,4 +1,438 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 539580,
+      "name": "dp-packet: L2 padding vs truncation vs offloads",
+      "version": 1,
+      "date": "2026-12-11T00:12:39+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539580",
+      "submitter": {
+        "name": "Ilya Maximets",
+        "email": "i.maximets@ovn.org"
+      },
+      "total": 7,
+      "cover_id": 2362895,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "ed0a6829aeb3a195522c152389fa9e7859461ecd",
+        "why": "default"
+      },
+      "branch": "series_539580",
+      "discovered": "2026-12-11T00:25:31Z",
+      "started": "2026-12-11T00:25:47Z",
+      "patches": [
+        {
+          "id": 2362897,
+          "number": 1,
+          "name": "[ovs-dev,1/7] dp-packet: Fix IP checksum of packets without payload.",
+          "msgid": "<20261211001253.1217797-2-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH 1/7] dp-packet: Fix IP checksum of packets without payload.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "f5477fd1af7a43170e0a76b7bfe00562cc7d378a",
+          "pushed": "2026-12-11T00:27:03Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T00:27:03Z",
+              "completed": "2026-12-11T00:27:03Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539580.2362897.apply-robot.final.1796948747.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539580-2362897-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-11T00:27:07Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T00:25:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539580.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:03Z",
+              "action": "applied",
+              "detail": "Commit f5477fd1af7a43170e0a76b7bfe00562cc7d378a on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:05Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539580 to f5477fd1af7a43170e0a76b7bfe00562cc7d378a.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:07Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit f5477fd1af7a43170e0a76b7bfe00562cc7d378a (request 539580-2362897-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:08Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362897.apply-robot.final.1796948747.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362896,
+          "number": 2,
+          "name": "[ovs-dev,2/7] dp-packet: Store the number of bytes to preserve in cutlen.",
+          "msgid": "<20261211001253.1217797-3-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH 2/7] dp-packet: Store the number of bytes to preserve in cutlen.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "93ab9fd5ecf7b527aa26fa267cb3477f2af45927",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T00:27:03Z",
+              "completed": "2026-12-11T00:27:03Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539580.2362896.apply-robot.final.1796948747.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T00:25:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539580.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:03Z",
+              "action": "applied",
+              "detail": "Commit 93ab9fd5ecf7b527aa26fa267cb3477f2af45927 on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:08Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362896.apply-robot.final.1796948747.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362899,
+          "number": 3,
+          "name": "[ovs-dev,3/7] dpif-netdev: Keep pending truncation in new batches.",
+          "msgid": "<20261211001253.1217797-4-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH 3/7] dpif-netdev: Keep pending truncation in new batches.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "b81140e07f8f61deed6850929fcb6e0e1613e4bb",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T00:27:03Z",
+              "completed": "2026-12-11T00:27:03Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539580.2362899.apply-robot.final.1796948747.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T00:25:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539580.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:03Z",
+              "action": "applied",
+              "detail": "Commit b81140e07f8f61deed6850929fcb6e0e1613e4bb on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:09Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362899.apply-robot.final.1796948747.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362900,
+          "number": 4,
+          "name": "[ovs-dev,4/7] dp-packet: Adjust L2 padding when truncating packets.",
+          "msgid": "<20261211001253.1217797-5-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH 4/7] dp-packet: Adjust L2 padding when truncating packets.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "f39da868a794c030c9f76141f44976d1afd0ab4c",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T00:27:03Z",
+              "completed": "2026-12-11T00:27:03Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539580.2362900.apply-robot.final.1796948747.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T00:25:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539580.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:03Z",
+              "action": "applied",
+              "detail": "Commit f39da868a794c030c9f76141f44976d1afd0ab4c on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:09Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362900.apply-robot.final.1796948747.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362902,
+          "number": 5,
+          "name": "[ovs-dev,5/7] dp-packet: Fix offloads of packets truncated into headers.",
+          "msgid": "<20261211001253.1217797-6-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH 5/7] dp-packet: Fix offloads of packets truncated into headers.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "b46cf79e1551cf6eb8bec0da7174ffae3783b979",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T00:27:03Z",
+              "completed": "2026-12-11T00:27:03Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539580.2362902.apply-robot.final.1796948747.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T00:25:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539580.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:03Z",
+              "action": "applied",
+              "detail": "Commit b46cf79e1551cf6eb8bec0da7174ffae3783b979 on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:10Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362902.apply-robot.final.1796948747.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362901,
+          "number": 6,
+          "name": "[ovs-dev,6/7] netdev-dummy: Add option to announce tunnel TSO support.",
+          "msgid": "<20261211001253.1217797-7-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH 6/7] netdev-dummy: Add option to announce tunnel TSO support.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "cde2d0393aa3d5a713080b45e6507c8ec33d2b19",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T00:27:03Z",
+              "completed": "2026-12-11T00:27:03Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539580.2362901.apply-robot.final.1796948747.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T00:25:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539580.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:03Z",
+              "action": "applied",
+              "detail": "Commit cde2d0393aa3d5a713080b45e6507c8ec33d2b19 on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:11Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362901.apply-robot.final.1796948747.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362903,
+          "number": 7,
+          "name": "[ovs-dev,7/7] netdev: Drop L2 padding before pushing tunnel header.",
+          "msgid": "<20261211001253.1217797-8-i.maximets@ovn.org>",
+          "subject": "[ovs-dev] [PATCH 7/7] netdev: Drop L2 padding before pushing tunnel header.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "20b9c57706c51effff215b8b97e4c2cfe32e18fb",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ed0a6829aeb3).",
+              "updated": "2026-12-11T00:27:03Z",
+              "completed": "2026-12-11T00:27:03Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539580.2362903.apply-robot.final.1796948747.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T00:25:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539580.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:03Z",
+              "action": "applied",
+              "detail": "Commit 20b9c57706c51effff215b8b97e4c2cfe32e18fb on base main (ed0a6829aeb3a195522c152389fa9e7859461ecd).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:27:12Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362903.apply-robot.final.1796948747.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-11T00:25:31Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+        },
+        {
+          "time": "2026-12-11T00:25:44Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 7 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+        },
+        {
+          "time": "2026-12-11T00:27:01Z",
+          "action": "base-selected",
+          "detail": "main at ed0a6829aeb3a195522c152389fa9e7859461ecd: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+        }
+      ]
+    }
+  ]
 }
