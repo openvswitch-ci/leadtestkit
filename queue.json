@@ -1,4 +1,81 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 539665,
+      "name": "ofproto-dpif-upcall: Dump and watch flows from the ukeys.",
+      "version": 1,
+      "date": "2026-12-11T10:24:40+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539665",
+      "submitter": {
+        "name": "Loke Berne",
+        "email": "loke@tehhobbit.net"
+      },
+      "total": 3,
+      "cover_id": 2363110,
+      "status": "queued",
+      "discovered": "2026-12-11T10:35:43Z",
+      "patches": [
+        {
+          "id": 2363114,
+          "number": 1,
+          "name": "[ovs-dev,1/3] ofproto-dpif-upcall: Add upcall/dump-ukeys.",
+          "msgid": "<20261211103052.30779-1-loke@tehhobbit.net>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-11T10:35:49Z",
+              "action": "discovered",
+              "detail": "Found in series 539665.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48763006481/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363115,
+          "number": 2,
+          "name": "[ovs-dev,2/3] ofproto-dpif-upcall: Add upcall/watch-ukeys.",
+          "msgid": "<20261211103052.30779-2-loke@tehhobbit.net>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-11T10:35:49Z",
+              "action": "discovered",
+              "detail": "Found in series 539665.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48763006481/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363116,
+          "number": 3,
+          "name": "[ovs-dev,3/3] ofproto-dpif-upcall: Report deleted flows in upcall/watch-ukeys.",
+          "msgid": "<20261211103052.30779-3-loke@tehhobbit.net>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-11T10:35:49Z",
+              "action": "discovered",
+              "detail": "Found in series 539665.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48763006481/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-11T10:35:43Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48763006481/attempts/1"
+        },
+        {
+          "time": "2026-12-11T10:35:49Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 3 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48763006481/attempts/1"
+        }
+      ]
+    }
+  ]
 }
