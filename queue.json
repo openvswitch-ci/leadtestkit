@@ -219,6 +219,18 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.539580.2362897.github-robot-freebsd-build-and-test.final.1796948747.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/48681664489/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:39:57Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061949.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48683193937/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:40:09Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061952.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48683193937/attempts/1"
             }
           ]
         },
@@ -532,6 +544,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362900.apply-robot.final.1796948747.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:39:23Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061946.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48683193937/attempts/1"
             }
           ]
         },
@@ -584,6 +602,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362902.apply-robot.final.1796948747.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:39:12Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061945.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48683193937/attempts/1"
             }
           ]
         },
@@ -636,6 +660,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362901.apply-robot.final.1796948747.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:39:34Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061947.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48683193937/attempts/1"
             }
           ]
         },
@@ -688,6 +718,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539580.2362903.apply-robot.final.1796948747.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48680977686/attempts/1"
+            },
+            {
+              "time": "2026-12-11T00:39:45Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061948.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/48683193937/attempts/1"
             }
           ]
         }
