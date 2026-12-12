@@ -85,8 +85,8 @@
               "id": 49007108276,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49007108276",
-              "status": "queued",
-              "updated": "2026-12-12T18:02:29Z",
+              "status": "in_progress",
+              "updated": "2026-12-12T18:08:27Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -226,6 +226,13 @@
               "detail": "Replied about github-robot: FreeBSD Build and Test (fail) to \"Ilya Maximets\" <i.maximets@ovn.org>. Message-ID: <leadtest.539937.2363974.github-robot-freebsd-build-and-test.reply.1797098353.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49006420306/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49007108261/attempts/1"
+            },
+            {
+              "time": "2026-12-12T18:08:27Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49007108276, attempt 1: in_progress.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49007959806/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49007108276/attempts/1"
             }
           ]
         }
