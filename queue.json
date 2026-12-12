@@ -232,6 +232,18 @@
               "detail": "Build and Test run 49016801159, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49016801159/attempts/1"
+            },
+            {
+              "time": "2026-12-12T19:49:00Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062146.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1"
+            },
+            {
+              "time": "2026-12-12T19:49:23Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062150.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1"
             }
           ]
         },
@@ -436,6 +448,12 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.539952.2363995.github-robot-freebsd-build-and-test.final.1797103934.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49017237655/attempts/1"
+            },
+            {
+              "time": "2026-12-12T19:49:34Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062151.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1"
             }
           ]
         },
@@ -662,6 +680,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539952.2363998.apply-robot.final.1797103934.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49015702007/attempts/1"
+            },
+            {
+              "time": "2026-12-12T19:48:27Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062142.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1"
             }
           ]
         },
@@ -714,6 +738,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539952.2364000.apply-robot.final.1797103934.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49015702007/attempts/1"
+            },
+            {
+              "time": "2026-12-12T19:48:38Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062143.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1"
             }
           ]
         },
@@ -766,6 +796,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539952.2364001.apply-robot.final.1797103934.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49015702007/attempts/1"
+            },
+            {
+              "time": "2026-12-12T19:48:49Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062144.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49017236242/attempts/1"
             }
           ]
         }
