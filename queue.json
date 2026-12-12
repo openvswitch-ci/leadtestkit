@@ -299,7 +299,7 @@
             "name": "Ilya Maximets",
             "email": "i.maximets@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "1e5d870eae61834f40783e42c112dd9ad410a4c4",
           "pushed": "2026-12-12T19:37:21Z",
           "runs": [
@@ -536,6 +536,12 @@
               "time": "2026-12-12T20:20:02Z",
               "action": "check-posted",
               "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062163.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49020287972/attempts/1"
+            },
+            {
+              "time": "2026-12-12T20:23:06Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49020287972/attempts/1"
             }
           ]
