@@ -33,7 +33,7 @@
             "name": "Ilya Maximets",
             "email": "i.maximets@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "6b75815974910420ecee0078e8bd9c785fad11c8",
           "pushed": "2026-12-12T19:32:08Z",
           "comments_seen": 3807412,
@@ -339,6 +339,12 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.539937.2363974.github-robot-freebsd-build-and-test.final.1797098353.2@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49015702007/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49007108261/attempts/2"
+            },
+            {
+              "time": "2026-12-12T19:44:01Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49015702007/attempts/1"
             }
           ]
         }
