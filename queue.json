@@ -1,4 +1,156 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 539952,
+      "name": "Fix header length checks in the userspace datapath.",
+      "version": 5,
+      "date": "2026-12-12T19:26:14+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=539952",
+      "submitter": {
+        "name": "Ilya Maximets",
+        "email": "i.maximets@ovn.org"
+      },
+      "total": 8,
+      "cover_id": 2363993,
+      "status": "queued",
+      "discovered": "2026-12-12T19:31:11Z",
+      "patches": [
+        {
+          "id": 2363994,
+          "number": 1,
+          "name": "[ovs-dev,v5,1/8] packets: Fix ND option walk in packet_set_nd().",
+          "msgid": "<20261212192817.1492706-2-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363995,
+          "number": 2,
+          "name": "[ovs-dev,v5,2/8] conntrack: Require a full chunk header in SCTP length check.",
+          "msgid": "<20261212192817.1492706-3-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363996,
+          "number": 3,
+          "name": "[ovs-dev,v5,3/8] conntrack: Reject ICMP over the wrong address family.",
+          "msgid": "<20261212192817.1492706-4-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363997,
+          "number": 4,
+          "name": "[ovs-dev,v5,4/8] packets: Don't update the checksum of a truncated TCP or SCTP header.",
+          "msgid": "<20261212192817.1492706-5-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363999,
+          "number": 5,
+          "name": "[ovs-dev,v5,5/8] netdev-native-tnl: Check ERSPAN header length before reading it.",
+          "msgid": "<20261212192817.1492706-6-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363998,
+          "number": 6,
+          "name": "[ovs-dev,v5,6/8] netdev-native-tnl: Check GRE base header length before reading it.",
+          "msgid": "<20261212192817.1492706-7-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2364000,
+          "number": 7,
+          "name": "[ovs-dev,v5,7/8] packets: Validate NSH header before set or pop.",
+          "msgid": "<20261212192817.1492706-8-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2364001,
+          "number": 8,
+          "name": "[ovs-dev,v5,8/8] odp-execute: Check ARP header length in set_arp().",
+          "msgid": "<20261212192817.1492706-9-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-12T19:31:17Z",
+              "action": "discovered",
+              "detail": "Found in series 539952.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-12T19:31:11Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+        },
+        {
+          "time": "2026-12-12T19:31:17Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 8 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49014145344/attempts/1"
+        }
+      ]
+    }
+  ]
 }
