@@ -23827,6 +23827,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Girish Kumar\" <2girishkumar@gmail.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540060.2364436.apply-robot.reply.1797187554.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49147967877/attempts/1"
+            },
+            {
+              "time": "2026-12-13T20:08:10Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062197.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49155948725/attempts/1"
             }
           ]
         }
