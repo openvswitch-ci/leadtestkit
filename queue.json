@@ -1,4 +1,25 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 540042,
+      "name": "",
+      "date": "",
+      "submitter": {
+        "email": ""
+      },
+      "total": 0,
+      "status": "new",
+      "discovered": "2026-12-13T16:35:45Z",
+      "patches": [],
+      "decisions": [
+        {
+          "time": "2026-12-13T16:35:45Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49133605314/attempts/1"
+        }
+      ]
+    }
+  ]
 }
