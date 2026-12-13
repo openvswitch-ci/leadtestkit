@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 540060,
+      "name": "[ovs-dev,v4] xlate: Skip tnl-neigh snoop for routed remotes.",
+      "version": 4,
+      "date": "2026-12-13T17:55:41+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540060",
+      "submitter": {
+        "name": "Girish Kumar",
+        "email": "2girishkumar@gmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-13T17:58:26Z",
+      "patches": [
+        {
+          "id": 2364436,
+          "number": 1,
+          "name": "[ovs-dev,v4] xlate: Skip tnl-neigh snoop for routed remotes.",
+          "msgid": "<CANxMjWRS5L+q93nkDfy9rOQpe+yMmp--DGfUucvEEw9NEGCSAA@mail.gmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-13T17:58:31Z",
+              "action": "discovered",
+              "detail": "Found in series 540060.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49141593399/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-13T17:58:26Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49141593399/attempts/1"
+        },
+        {
+          "time": "2026-12-13T17:58:31Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49141593399/attempts/1"
+        }
+      ]
+    }
+  ]
 }
