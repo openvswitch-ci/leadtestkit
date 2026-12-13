@@ -218,6 +218,18 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.540042.2364353.github-robot-freebsd-build-and-test.final.1797180724.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49136802673/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49136864291/attempts/1"
+            },
+            {
+              "time": "2026-12-13T17:02:14Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062191.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49136802673/attempts/1"
+            },
+            {
+              "time": "2026-12-13T17:02:26Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062193.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49136802673/attempts/1"
             }
           ]
         }
