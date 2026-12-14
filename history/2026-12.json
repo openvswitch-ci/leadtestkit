@@ -24188,6 +24188,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49226466567/attempts/1"
+            },
+            {
+              "time": "2026-12-14T06:38:08Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062213.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49228479638/attempts/1"
             }
           ]
         }
