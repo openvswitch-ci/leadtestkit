@@ -14074,7 +14074,7 @@
           "status": "done",
           "sha": "bbbff000668bfc0f305e4ff90fe6451101080a55",
           "pushed": "2026-12-09T22:44:22Z",
-          "comments_seen": 3805495,
+          "comments_seen": 3808518,
           "runs": [
             {
               "kind": "apply",
@@ -24618,6 +24618,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Tiago Pires\" <tiago.pires@magalu.cloud>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540285.2365021.apply-robot.reply.1797284648.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49399083248/attempts/1"
+            },
+            {
+              "time": "2026-12-14T21:53:09Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062243.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49402004609/attempts/1"
             }
           ]
         },
