@@ -1,4 +1,58 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 540116,
+      "name": "[ovs-dev,net-next,v3] net: openvswitch: keep the CT limit RCU pointer type",
+      "version": 3,
+      "date": "2026-12-14T05:45:31+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540116",
+      "submitter": {
+        "name": "Yuqi Xu",
+        "email": "xuyuqiabc@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-14T05:47:20Z",
+      "finished": "2026-12-14T05:47:20Z",
+      "patches": [
+        {
+          "id": 2364584,
+          "number": 1,
+          "name": "[ovs-dev,net-next,v3] net: openvswitch: keep the CT limit RCU pointer type",
+          "msgid": "<20261214134531.279131-1-xuyuqiabc@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-14T05:47:25Z",
+              "action": "discovered",
+              "detail": "Found in series 540116.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49220799918/attempts/1"
+            },
+            {
+              "time": "2026-12-14T05:47:25Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49220799918/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-14T05:47:20Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49220799918/attempts/1"
+        },
+        {
+          "time": "2026-12-14T05:47:25Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49220799918/attempts/1"
+        }
+      ]
+    }
+  ]
 }
