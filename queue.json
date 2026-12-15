@@ -1301,6 +1301,67 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
         }
       ]
+    },
+    {
+      "id": 540478,
+      "name": "Release patches for v3.3.10.",
+      "version": 1,
+      "date": "2026-12-15T16:08:08+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540478",
+      "submitter": {
+        "name": "Ilya Maximets",
+        "email": "i.maximets@ovn.org"
+      },
+      "total": 2,
+      "cover_id": 2365582,
+      "status": "queued",
+      "discovered": "2026-12-15T16:08:42Z",
+      "patches": [
+        {
+          "id": 2365581,
+          "number": 1,
+          "name": "[ovs-dev,branch-3.3,1/2] Set release date for 3.3.10.",
+          "msgid": "<20261215160813.2035240-2-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T16:09:09Z",
+              "action": "discovered",
+              "detail": "Found in series 540478.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49581634851/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365583,
+          "number": 2,
+          "name": "[ovs-dev,branch-3.3,2/2] Prepare for 3.3.11.",
+          "msgid": "<20261215160813.2035240-3-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T16:09:09Z",
+              "action": "discovered",
+              "detail": "Found in series 540478.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49581634851/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T16:08:42Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49581634851/attempts/1"
+        },
+        {
+          "time": "2026-12-15T16:09:09Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49581634851/attempts/1"
+        }
+      ]
     }
   ]
 }
