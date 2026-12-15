@@ -86,8 +86,11 @@
               "id": 49591117158,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49591117158",
-              "status": "in_progress",
-              "updated": "2026-12-15T16:55:27Z",
+              "status": "requested",
+              "conclusion": "cancelled",
+              "updated": "2026-12-15T17:18:20Z",
+              "min_attempt": 1,
+              "auto_reruns": 1,
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -243,6 +246,20 @@
               "action": "workflow-updated",
               "detail": "Build and Test run 49591117158, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49591618579/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49591117158/attempts/1"
+            },
+            {
+              "time": "2026-12-15T17:18:20Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49591117158, attempt 1: completed: cancelled.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49598239432/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49591117158/attempts/1"
+            },
+            {
+              "time": "2026-12-15T17:18:20Z",
+              "action": "rerun",
+              "detail": "Restarted cancelled Build and Test run 49591117158, attempt 1.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49598239432/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49591117158/attempts/1"
             }
           ]
