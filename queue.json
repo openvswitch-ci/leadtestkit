@@ -261,6 +261,51 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49517781987/attempts/1"
         }
       ]
+    },
+    {
+      "id": 540388,
+      "name": "[ovs-dev] tests: Fix DPDK partial offload hit check.",
+      "version": 1,
+      "date": "2026-12-15T10:44:46+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540388",
+      "submitter": {
+        "name": "Eelco Chaudron",
+        "email": "echaudron@ovn.org"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-15T10:52:05Z",
+      "patches": [
+        {
+          "id": 2365322,
+          "number": 1,
+          "name": "[ovs-dev] tests: Fix DPDK partial offload hit check.",
+          "msgid": "<94de9b70ca8de7d2e4852e5ca33c1c0f4f448048.1797331486.git.echaudron@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T10:52:11Z",
+              "action": "discovered",
+              "detail": "Found in series 540388.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49520491159/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T10:52:05Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49520491159/attempts/1"
+        },
+        {
+          "time": "2026-12-15T10:52:11Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49520491159/attempts/1"
+        }
+      ]
     }
   ]
 }
