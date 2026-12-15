@@ -786,6 +786,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49581634851/attempts/1"
+            },
+            {
+              "time": "2026-12-15T16:26:16Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062340.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
             }
           ]
         },
@@ -1037,6 +1043,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
+            },
+            {
+              "time": "2026-12-15T16:26:44Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062345.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
             }
           ]
         },
@@ -1254,6 +1266,12 @@
               "detail": "Build and Test run 49581986198, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49581986198/attempts/1"
+            },
+            {
+              "time": "2026-12-15T16:26:05Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062339.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
             }
           ]
         },
@@ -1451,6 +1469,18 @@
               "time": "2026-12-15T16:25:54Z",
               "action": "check-posted",
               "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/openvswitch-ci/ovs-test/actions/runs/49586266508.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
+            },
+            {
+              "time": "2026-12-15T16:26:33Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062343.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
+            },
+            {
+              "time": "2026-12-15T16:26:55Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062346.html",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
             }
           ]
