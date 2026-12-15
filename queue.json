@@ -238,6 +238,12 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.540483.2365596.github-robot-freebsd-build-and-test.final.1797363199.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49629458465/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49628699665/attempts/1"
+            },
+            {
+              "time": "2026-12-15T20:02:44Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062436.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49632520588/attempts/1"
             }
           ]
         },
@@ -442,6 +448,18 @@
               "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.540483.2365598.github-robot-freebsd-build-and-test.final.1797363199.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49629458465/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49631833324/attempts/1"
+            },
+            {
+              "time": "2026-12-15T20:02:30Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062433.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49632520588/attempts/1"
+            },
+            {
+              "time": "2026-12-15T20:02:59Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062437.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49632520588/attempts/1"
             }
           ]
         }
