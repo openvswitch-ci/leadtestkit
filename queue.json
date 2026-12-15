@@ -498,21 +498,90 @@
       },
       "total": 2,
       "cover_id": 2365593,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "branch-3.7",
+        "sha": "93b13908027708ad3f418f05d73af8ea07e101d3",
+        "why": "subject: branch-3.7"
+      },
+      "branch": "series_540482",
       "discovered": "2026-12-15T16:25:15Z",
+      "started": "2026-12-15T18:54:33Z",
       "patches": [
         {
           "id": 2365595,
           "number": 1,
           "name": "[ovs-dev,branch-3.7,1/2] Set release date for 3.7.2.",
           "msgid": "<20261215160858.2035684-2-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH branch-3.7 1/2] Set release date for 3.7.2.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "fa38676aeaa0172a1ece920565676fb1b614561e",
+          "pushed": "2026-12-15T18:54:51Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of branch-3.7 (93b139080277).",
+              "updated": "2026-12-15T18:54:51Z",
+              "completed": "2026-12-15T18:54:51Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540482.2365595.apply-robot.final.1797360873.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540482-2365595-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-15T18:54:55Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T16:25:43Z",
               "action": "discovered",
               "detail": "Found in series 540482.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:54:51Z",
+              "action": "applied",
+              "detail": "Commit fa38676aeaa0172a1ece920565676fb1b614561e on base branch-3.7 (93b13908027708ad3f418f05d73af8ea07e101d3).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49620197209/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:54:53Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540482 to fa38676aeaa0172a1ece920565676fb1b614561e.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49620197209/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:54:55Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit fa38676aeaa0172a1ece920565676fb1b614561e (request 540482-2365595-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49620197209/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:54:57Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540482.2365595.apply-robot.final.1797360873.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49620197209/attempts/1"
             }
           ]
         },
@@ -521,13 +590,50 @@
           "number": 2,
           "name": "[ovs-dev,branch-3.7,2/2] Prepare for 3.7.3.",
           "msgid": "<20261215160858.2035684-3-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH branch-3.7 2/2] Prepare for 3.7.3.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "3e708d0d5337c6d477e89918aa6b7f06db496789",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of branch-3.7 (93b139080277).",
+              "updated": "2026-12-15T18:54:51Z",
+              "completed": "2026-12-15T18:54:51Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540482.2365594.apply-robot.final.1797360873.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T16:25:43Z",
               "action": "discovered",
               "detail": "Found in series 540482.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:54:51Z",
+              "action": "applied",
+              "detail": "Commit 3e708d0d5337c6d477e89918aa6b7f06db496789 on base branch-3.7 (93b13908027708ad3f418f05d73af8ea07e101d3).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49620197209/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:54:58Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540482.2365594.apply-robot.final.1797360873.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49620197209/attempts/1"
             }
           ]
         }
@@ -544,6 +650,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 2 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49584994442/attempts/1"
+        },
+        {
+          "time": "2026-12-15T18:54:45Z",
+          "action": "base-selected",
+          "detail": "branch-3.7 at 93b13908027708ad3f418f05d73af8ea07e101d3: subject: branch-3.7.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49620197209/attempts/1"
         }
       ]
     },
