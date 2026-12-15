@@ -1062,7 +1062,7 @@
             "name": "Ilya Maximets",
             "email": "i.maximets@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "aaf7ec3453d958558837470b718c4bbac2a50b22",
           "pushed": "2026-12-15T15:53:57Z",
           "runs": [
@@ -1294,6 +1294,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.540443.2365520.github-robot-build-and-test.final.1797345751.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49588329808/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49581986198/attempts/1"
+            },
+            {
+              "time": "2026-12-15T16:41:56Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49588329808/attempts/1"
             }
           ]
         },
