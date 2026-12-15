@@ -85,15 +85,23 @@
               "id": 49559882850,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49559882850",
-              "status": "in_progress",
-              "updated": "2026-12-15T14:27:49Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-15T14:42:26Z",
+              "completed": "2026-12-15T14:42:26Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.540431.2365491.github-robot-build-and-test.pending.1797343918.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540431.2365491.github-robot-build-and-test.final.1797343918.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -237,6 +245,20 @@
               "detail": "Build and Test run 49559882850, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49559882850/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:42:26Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49559882850, attempt 1: completed: success.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49559882850/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:14Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.540431.2365491.github-robot-build-and-test.final.1797343918.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49559882850/attempts/1"
             }
           ]
         }
@@ -346,8 +368,8 @@
               "id": 49562375755,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375755",
-              "status": "queued",
-              "updated": "2026-12-15T14:31:13Z",
+              "status": "in_progress",
+              "updated": "2026-12-15T14:42:27Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -362,15 +384,23 @@
               "id": 49562375819,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375819",
-              "status": "in_progress",
-              "updated": "2026-12-15T14:27:50Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-15T14:42:27Z",
+              "completed": "2026-12-15T14:42:27Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.540432.2365492.github-robot-freebsd-build-and-test.pending.1797344649.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540432.2365492.github-robot-freebsd-build-and-test.final.1797344649.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             }
           ],
           "decisions": [
@@ -464,6 +494,27 @@
               "detail": "Build and Test run 49562375755, attempt 1: queued.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375755/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:42:27Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49562375755, attempt 1: in_progress.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375755/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:42:27Z",
+              "action": "workflow-updated",
+              "detail": "FreeBSD Build and Test run 49562375819, attempt 1: completed: success.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375819/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:16Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: FreeBSD Build and Test (success). Message-ID: <leadtest.540432.2365492.github-robot-freebsd-build-and-test.final.1797344649.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375819/attempts/1"
             }
           ]
         }
@@ -501,21 +552,90 @@
       },
       "total": 6,
       "cover_id": 2365515,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "e32b951470db3dd6a8d70f423d07e7d2c1d4a597",
+        "why": "default"
+      },
+      "branch": "series_540443",
       "discovered": "2026-12-15T14:31:07Z",
+      "started": "2026-12-15T14:42:31Z",
       "patches": [
         {
           "id": 2365516,
           "number": 1,
           "name": "[ovs-dev,v6,1/6] netdev-native-tnl: Use the actual L2 header length on tunnel pop.",
           "msgid": "<20261215142929.2022603-2-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH v6 1/6] netdev-native-tnl: Use the actual L2 header length on tunnel pop.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "69866f89453b24a4328da9a2b9e142586593a306",
+          "pushed": "2026-12-15T14:43:10Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e32b951470db).",
+              "updated": "2026-12-15T14:43:10Z",
+              "completed": "2026-12-15T14:43:10Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540443.2365516.apply-robot.final.1797345751.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540443-2365516-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-15T14:43:13Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T14:31:13Z",
               "action": "discovered",
               "detail": "Found in series 540443.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:10Z",
+              "action": "applied",
+              "detail": "Commit 69866f89453b24a4328da9a2b9e142586593a306 on base main (e32b951470db3dd6a8d70f423d07e7d2c1d4a597).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:11Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540443 to 69866f89453b24a4328da9a2b9e142586593a306.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:13Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 69866f89453b24a4328da9a2b9e142586593a306 (request 540443-2365516-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540443.2365516.apply-robot.final.1797345751.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
             }
           ]
         },
@@ -524,13 +644,50 @@
           "number": 2,
           "name": "[ovs-dev,v6,2/6] netdev-native-tnl: Check ERSPAN header length before reading it.",
           "msgid": "<20261215142929.2022603-3-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH v6 2/6] netdev-native-tnl: Check ERSPAN header length before reading it.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "934cc84deea45afca74415514453dcbee6812762",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e32b951470db).",
+              "updated": "2026-12-15T14:43:10Z",
+              "completed": "2026-12-15T14:43:10Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540443.2365517.apply-robot.final.1797345751.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T14:31:13Z",
               "action": "discovered",
               "detail": "Found in series 540443.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:10Z",
+              "action": "applied",
+              "detail": "Commit 934cc84deea45afca74415514453dcbee6812762 on base main (e32b951470db3dd6a8d70f423d07e7d2c1d4a597).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540443.2365517.apply-robot.final.1797345751.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
             }
           ]
         },
@@ -539,13 +696,50 @@
           "number": 3,
           "name": "[ovs-dev,v6,3/6] netdev-native-tnl: Check GRE base header length before reading it.",
           "msgid": "<20261215142929.2022603-4-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH v6 3/6] netdev-native-tnl: Check GRE base header length before reading it.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "87823011819986aa844498b46aa3b97b5e586923",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e32b951470db).",
+              "updated": "2026-12-15T14:43:10Z",
+              "completed": "2026-12-15T14:43:10Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540443.2365518.apply-robot.final.1797345751.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T14:31:13Z",
               "action": "discovered",
               "detail": "Found in series 540443.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:10Z",
+              "action": "applied",
+              "detail": "Commit 87823011819986aa844498b46aa3b97b5e586923 on base main (e32b951470db3dd6a8d70f423d07e7d2c1d4a597).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:19Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540443.2365518.apply-robot.final.1797345751.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
             }
           ]
         },
@@ -554,13 +748,50 @@
           "number": 4,
           "name": "[ovs-dev,v6,4/6] netdev-native-tnl: Don't assume an Ethernet II header on tunnel pop.",
           "msgid": "<20261215142929.2022603-5-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH v6 4/6] netdev-native-tnl: Don't assume an Ethernet II header on tunnel pop.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "2b521eb5d8b4912f15f195e2271b460b5be6072a",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e32b951470db).",
+              "updated": "2026-12-15T14:43:10Z",
+              "completed": "2026-12-15T14:43:10Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540443.2365519.apply-robot.final.1797345751.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T14:31:13Z",
               "action": "discovered",
               "detail": "Found in series 540443.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:10Z",
+              "action": "applied",
+              "detail": "Commit 2b521eb5d8b4912f15f195e2271b460b5be6072a on base main (e32b951470db3dd6a8d70f423d07e7d2c1d4a597).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:20Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540443.2365519.apply-robot.final.1797345751.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
             }
           ]
         },
@@ -569,13 +800,50 @@
           "number": 5,
           "name": "[ovs-dev,v6,5/6] ofproto-dpif-xlate: Match on the NSH next protocol when decap fails.",
           "msgid": "<20261215142929.2022603-6-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH v6 5/6] ofproto-dpif-xlate: Match on the NSH next protocol when decap fails.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "aaf7ec3453d958558837470b718c4bbac2a50b22",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e32b951470db).",
+              "updated": "2026-12-15T14:43:10Z",
+              "completed": "2026-12-15T14:43:10Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540443.2365520.apply-robot.final.1797345751.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T14:31:13Z",
               "action": "discovered",
               "detail": "Found in series 540443.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:10Z",
+              "action": "applied",
+              "detail": "Commit aaf7ec3453d958558837470b718c4bbac2a50b22 on base main (e32b951470db3dd6a8d70f423d07e7d2c1d4a597).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:20Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540443.2365520.apply-robot.final.1797345751.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
             }
           ]
         },
@@ -584,13 +852,50 @@
           "number": 6,
           "name": "[ovs-dev,v6,6/6] packets: Validate NSH header before set or pop.",
           "msgid": "<20261215142929.2022603-7-i.maximets@ovn.org>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH v6 6/6] packets: Validate NSH header before set or pop.",
+          "sender": {
+            "name": "Ilya Maximets",
+            "email": "i.maximets@ovn.org"
+          },
+          "status": "applied",
+          "sha": "0a272964250e6b083312af41d7882b29a5731175",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e32b951470db).",
+              "updated": "2026-12-15T14:43:10Z",
+              "completed": "2026-12-15T14:43:10Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540443.2365521.apply-robot.final.1797345751.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T14:31:13Z",
               "action": "discovered",
               "detail": "Found in series 540443.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:10Z",
+              "action": "applied",
+              "detail": "Commit 0a272964250e6b083312af41d7882b29a5731175 on base main (e32b951470db3dd6a8d70f423d07e7d2c1d4a597).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:43:21Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540443.2365521.apply-robot.final.1797345751.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
             }
           ]
         }
@@ -607,6 +912,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 6 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+        },
+        {
+          "time": "2026-12-15T14:43:08Z",
+          "action": "base-selected",
+          "detail": "main at e32b951470db3dd6a8d70f423d07e7d2c1d4a597: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49565158141/attempts/1"
         }
       ]
     }
