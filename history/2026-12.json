@@ -23166,6 +23166,7 @@
           "status": "done",
           "sha": "d3e2e69858144191c375fa843e14be857939de68",
           "pushed": "2026-12-12T21:15:48Z",
+          "comments_seen": 3808872,
           "runs": [
             {
               "kind": "apply",
@@ -25315,6 +25316,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49528518570/attempts/1"
+            },
+            {
+              "time": "2026-12-15T11:38:09Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062268.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49531132812/attempts/1"
             }
           ]
         }
