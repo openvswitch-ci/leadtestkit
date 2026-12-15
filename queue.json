@@ -346,8 +346,8 @@
               "id": 49562375755,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375755",
-              "status": "in_progress",
-              "updated": "2026-12-15T14:27:50Z",
+              "status": "queued",
+              "updated": "2026-12-15T14:31:13Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -457,6 +457,13 @@
               "detail": "Sent pending email for github-robot: FreeBSD Build and Test (pending). Message-ID: <leadtest.540432.2365492.github-robot-freebsd-build-and-test.pending.1797344649.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375819/attempts/1"
+            },
+            {
+              "time": "2026-12-15T14:31:13Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49562375755, attempt 1: queued.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49562375755/attempts/1"
             }
           ]
         }
@@ -478,6 +485,127 @@
           "time": "2026-12-15T14:24:11Z",
           "action": "base-selected",
           "detail": "main at e32b951470db3dd6a8d70f423d07e7d2c1d4a597: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 540443,
+      "name": "Fix header length checks in the userspace datapath.",
+      "version": 6,
+      "date": "2026-12-15T14:28:48+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540443",
+      "submitter": {
+        "name": "Ilya Maximets",
+        "email": "i.maximets@ovn.org"
+      },
+      "total": 6,
+      "cover_id": 2365515,
+      "status": "queued",
+      "discovered": "2026-12-15T14:31:07Z",
+      "patches": [
+        {
+          "id": 2365516,
+          "number": 1,
+          "name": "[ovs-dev,v6,1/6] netdev-native-tnl: Use the actual L2 header length on tunnel pop.",
+          "msgid": "<20261215142929.2022603-2-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T14:31:13Z",
+              "action": "discovered",
+              "detail": "Found in series 540443.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365517,
+          "number": 2,
+          "name": "[ovs-dev,v6,2/6] netdev-native-tnl: Check ERSPAN header length before reading it.",
+          "msgid": "<20261215142929.2022603-3-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T14:31:13Z",
+              "action": "discovered",
+              "detail": "Found in series 540443.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365518,
+          "number": 3,
+          "name": "[ovs-dev,v6,3/6] netdev-native-tnl: Check GRE base header length before reading it.",
+          "msgid": "<20261215142929.2022603-4-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T14:31:13Z",
+              "action": "discovered",
+              "detail": "Found in series 540443.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365519,
+          "number": 4,
+          "name": "[ovs-dev,v6,4/6] netdev-native-tnl: Don't assume an Ethernet II header on tunnel pop.",
+          "msgid": "<20261215142929.2022603-5-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T14:31:13Z",
+              "action": "discovered",
+              "detail": "Found in series 540443.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365520,
+          "number": 5,
+          "name": "[ovs-dev,v6,5/6] ofproto-dpif-xlate: Match on the NSH next protocol when decap fails.",
+          "msgid": "<20261215142929.2022603-6-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T14:31:13Z",
+              "action": "discovered",
+              "detail": "Found in series 540443.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365521,
+          "number": 6,
+          "name": "[ovs-dev,v6,6/6] packets: Validate NSH header before set or pop.",
+          "msgid": "<20261215142929.2022603-7-i.maximets@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T14:31:13Z",
+              "action": "discovered",
+              "detail": "Found in series 540443.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T14:31:07Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
+        },
+        {
+          "time": "2026-12-15T14:31:13Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 6 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49561983406/attempts/1"
         }
       ]
