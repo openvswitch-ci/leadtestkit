@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 540784,
+      "name": "[ovs-dev] ofproto-dpif-xlate: Index ports by name for tunnel route lookup.",
+      "version": 1,
+      "date": "2026-12-16T16:51:26+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540784",
+      "submitter": {
+        "name": "Salem Sol",
+        "email": "salems@nvidia.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-16T16:52:01Z",
+      "patches": [
+        {
+          "id": 2366714,
+          "number": 1,
+          "name": "[ovs-dev] ofproto-dpif-xlate: Index ports by name for tunnel route lookup.",
+          "msgid": "<20261216165123.38169-1-salems@nvidia.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T16:52:07Z",
+              "action": "discovered",
+              "detail": "Found in series 540784.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49848411111/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-16T16:52:01Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49848411111/attempts/1"
+        },
+        {
+          "time": "2026-12-16T16:52:07Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49848411111/attempts/1"
+        }
+      ]
+    }
+  ]
 }
