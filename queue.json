@@ -87,15 +87,24 @@
               "id": 49896265172,
               "attempt": 1,
               "url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49896265172",
-              "status": "in_progress",
-              "updated": "2026-12-16T20:34:22Z",
+              "status": "completed",
+              "conclusion": "failure",
+              "result": "fail",
+              "updated": "2026-12-16T20:49:46Z",
+              "completed": "2026-12-16T20:49:46Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.540825.2366857.github-robot-build-and-test.pending.1797452600.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540825.2366857.github-robot-build-and-test.final.1797452600.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.540825.2366857.github-robot-build-and-test.reply.1797452600.1@ovn.org>"
+              }
             },
             {
               "kind": "push",
@@ -252,6 +261,27 @@
               "action": "check-posted",
               "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062645.html",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
+            },
+            {
+              "time": "2026-12-16T20:49:46Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49896265172, attempt 1: completed: failure.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49896265172/attempts/1"
+            },
+            {
+              "time": "2026-12-16T20:49:49Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (fail). Message-ID: <leadtest.540825.2366857.github-robot-build-and-test.final.1797452600.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49896265172/attempts/1"
+            },
+            {
+              "time": "2026-12-16T20:49:50Z",
+              "action": "reply-sent",
+              "detail": "Replied about github-robot: Build and Test (fail) to \"Aeliton G. Silva\" <aeliton.silva@magalu.cloud>. Message-ID: <leadtest.540825.2366857.github-robot-build-and-test.reply.1797452600.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1",
+              "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49896265172/attempts/1"
             }
           ]
         }
