@@ -31084,6 +31084,7 @@
           "status": "done",
           "sha": "2756ed9ec4f5562b9b276f9c9ed5c5f2e37994ca",
           "pushed": "2026-12-15T19:49:00Z",
+          "comments_seen": 3809897,
           "runs": [
             {
               "kind": "apply",
@@ -31839,6 +31840,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Eli Britstein\" <elibr@nvidia.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540710.2366471.apply-robot.reply.1797425651.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49801021498/attempts/1"
+            },
+            {
+              "time": "2026-12-16T13:08:21Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062593.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49803818597/attempts/1"
             }
           ]
         },
