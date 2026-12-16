@@ -33,7 +33,7 @@
             "name": "Aeliton G. Silva",
             "email": "aeliton.silva@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "5b4e349e11246b15addaa24bfff138f954323ad7",
           "pushed": "2026-12-16T20:23:25Z",
           "comments_seen": 3810258,
@@ -282,6 +282,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Aeliton G. Silva\" <aeliton.silva@magalu.cloud>. Message-ID: <leadtest.540825.2366857.github-robot-build-and-test.reply.1797452600.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49896265172/attempts/1"
+            },
+            {
+              "time": "2026-12-16T20:52:55Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49902086003/attempts/1"
             }
           ]
         }
