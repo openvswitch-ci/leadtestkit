@@ -1,4 +1,66 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 540710,
+      "name": "Clone offloaded flow on foreign PMD.",
+      "version": 1,
+      "date": "2026-12-16T12:47:20+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540710",
+      "submitter": {
+        "name": "Eli Britstein",
+        "email": "elibr@nvidia.com"
+      },
+      "total": 2,
+      "cover_id": 2366470,
+      "status": "queued",
+      "discovered": "2026-12-16T12:50:59Z",
+      "patches": [
+        {
+          "id": 2366471,
+          "number": 1,
+          "name": "[ovs-dev,v1,1/2] ofproto-dpif-upcall: Allow creating ukey from cloned flows.",
+          "msgid": "<20261216124722.1113688-2-elibr@nvidia.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T12:51:05Z",
+              "action": "discovered",
+              "detail": "Found in series 540710.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49798293360/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2366472,
+          "number": 2,
+          "name": "[ovs-dev,v1,2/2] dpif-netdev: Clone flow on foreign PMD.",
+          "msgid": "<20261216124722.1113688-3-elibr@nvidia.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T12:51:05Z",
+              "action": "discovered",
+              "detail": "Found in series 540710.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49798293360/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-16T12:50:59Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49798293360/attempts/1"
+        },
+        {
+          "time": "2026-12-16T12:51:05Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49798293360/attempts/1"
+        }
+      ]
+    }
+  ]
 }
