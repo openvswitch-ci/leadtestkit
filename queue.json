@@ -234,6 +234,24 @@
               "detail": "Build and Test run 49896265172, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49896045034/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/49896265172/attempts/1"
+            },
+            {
+              "time": "2026-12-16T20:38:37Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062641.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
+            },
+            {
+              "time": "2026-12-16T20:38:49Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062642.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
+            },
+            {
+              "time": "2026-12-16T20:39:00Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062645.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
             }
           ]
         }
@@ -256,133 +274,6 @@
           "action": "base-selected",
           "detail": "main at 2cd633488d21e5d1b4b2ca200fe22edc4261a6c9: default.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49896045034/attempts/1"
-        }
-      ]
-    },
-    {
-      "id": 540826,
-      "name": "[ovs-dev,v2,1/2] northd: Remove a deleted route from its route group by pointer.",
-      "version": 2,
-      "date": "2026-12-16T20:27:02+11:00",
-      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=540826",
-      "submitter": {
-        "name": "Aeliton G. Silva",
-        "email": "aeliton.silva@magalu.cloud"
-      },
-      "total": 2,
-      "status": "testing",
-      "base": {
-        "git_url": "https://github.com/openvswitch/ovs.git",
-        "branch": "main",
-        "sha": "2cd633488d21e5d1b4b2ca200fe22edc4261a6c9",
-        "why": "default"
-      },
-      "discovered": "2026-12-16T20:37:49Z",
-      "started": "2026-12-16T20:38:16Z",
-      "patches": [
-        {
-          "id": 2366858,
-          "number": 1,
-          "name": "[ovs-dev,v2,1/2] northd: Remove a deleted route from its route group by pointer.",
-          "msgid": "<20261216202703.208935-1-aeliton.silva@magalu.cloud>",
-          "subject": "[ovs-dev] [PATCH v2 1/2] northd: Remove a deleted route from its route group by pointer.",
-          "sender": {
-            "name": "Aeliton G. Silva",
-            "email": "aeliton.silva@magalu.cloud"
-          },
-          "status": "apply-failed",
-          "runs": [
-            {
-              "kind": "apply",
-              "workflow": "apply-robot",
-              "status": "completed",
-              "result": "fail",
-              "details": "Failed to apply on top of main (2cd633488d21):\n\nPatch failed at 0001 northd: Remove a deleted route from its route group by pointer.\n\nerror: sha1 information is lacking or useless (northd/en-group-ecmp-route.c).\nerror: could not build fake ancestor\nhint: Use 'git am --show-current-patch=diff' to see the failed patch\nhint: When you have resolved this problem, run \"git am --continue\".\nhint: If you prefer to skip this patch, run \"git am --skip\" instead.\nhint: To restore the original branch and stop patching, run \"git am --abort\".\nhint: Disable this message with \"git config set advice.mergeConflict false\"",
-              "updated": "2026-12-16T20:38:25Z",
-              "completed": "2026-12-16T20:38:25Z",
-              "pending": {},
-              "final": {
-                "email": "sent",
-                "message_id": "<leadtest.540826.2366858.apply-robot.final.1797453496.1@ovn.org>"
-              },
-              "reply": {
-                "email": "sent",
-                "message_id": "<leadtest.540826.2366858.apply-robot.reply.1797453496.1@ovn.org>"
-              }
-            }
-          ],
-          "decisions": [
-            {
-              "time": "2026-12-16T20:38:01Z",
-              "action": "discovered",
-              "detail": "Found in series 540826.",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-            },
-            {
-              "time": "2026-12-16T20:38:25Z",
-              "action": "apply-failed",
-              "detail": "Failed to apply on top of main (2cd633488d21):\n\nPatch failed at 0001 northd: Remove a deleted route from its route group by pointer.\n\nerror: sha1 information is lacking or useless (northd/en-group-ecmp-route.c).\nerror: could not build fake ancestor\nhint: Use 'git am --show-current-patch=diff' to see the failed patch\nhint: When you have resolved this problem, run \"git am --continue\".\nhint: If you prefer to skip this patch, run \"git am --skip\" instead.\nhint: To restore the original branch and stop patching, run \"git am --abort\".\nhint: Disable this message with \"git config set advice.mergeConflict false\"",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-            },
-            {
-              "time": "2026-12-16T20:38:27Z",
-              "action": "report-sent",
-              "detail": "Sent final email for apply-robot (fail). Message-ID: <leadtest.540826.2366858.apply-robot.final.1797453496.1@ovn.org>.",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-            },
-            {
-              "time": "2026-12-16T20:38:28Z",
-              "action": "reply-sent",
-              "detail": "Replied about apply-robot (fail) to \"Aeliton G. Silva\" <aeliton.silva@magalu.cloud>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540826.2366858.apply-robot.reply.1797453496.1@ovn.org>.",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-            }
-          ]
-        },
-        {
-          "id": 2366860,
-          "number": 2,
-          "name": "[ovs-dev,v2,2/2] northd: Handle origin=connected static route changes incrementally.",
-          "msgid": "<20261216202703.208935-2-aeliton.silva@magalu.cloud>",
-          "subject": "[ovs-dev] [PATCH v2 2/2] northd: Handle origin=connected static route changes incrementally.",
-          "sender": {
-            "name": "Aeliton G. Silva",
-            "email": "aeliton.silva@magalu.cloud"
-          },
-          "status": "not-applied",
-          "decisions": [
-            {
-              "time": "2026-12-16T20:38:01Z",
-              "action": "discovered",
-              "detail": "Found in series 540826.",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-            },
-            {
-              "time": "2026-12-16T20:38:25Z",
-              "action": "not-applied",
-              "detail": "An earlier patch failed to apply.",
-              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-            }
-          ]
-        }
-      ],
-      "decisions": [
-        {
-          "time": "2026-12-16T20:37:49Z",
-          "action": "discovered",
-          "detail": "Found in Patchwork.",
-          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-        },
-        {
-          "time": "2026-12-16T20:38:01Z",
-          "action": "queued",
-          "detail": "Eligible for testing; 2 patches.",
-          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
-        },
-        {
-          "time": "2026-12-16T20:38:24Z",
-          "action": "base-selected",
-          "detail": "main at 2cd633488d21e5d1b4b2ca200fe22edc4261a6c9: default.",
-          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/49899101677/attempts/1"
         }
       ]
     }
