@@ -1,4 +1,58 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 541029,
+      "name": "[ovs-dev,RFC] ovsdb-idl: Add per-table row update callbacks.",
+      "version": 1,
+      "date": "2026-12-17T15:57:42+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541029",
+      "submitter": {
+        "name": "Mairtin O'Loingsigh",
+        "email": "moloings@redhat.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "RFC",
+      "discovered": "2026-12-17T15:59:07Z",
+      "finished": "2026-12-17T15:59:07Z",
+      "patches": [
+        {
+          "id": 2367516,
+          "number": 1,
+          "name": "[ovs-dev,RFC] ovsdb-idl: Add per-table row update callbacks.",
+          "msgid": "<20261217155742.2417492-1-moloings@redhat.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-17T15:59:13Z",
+              "action": "discovered",
+              "detail": "Found in series 541029.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50093897711/attempts/1"
+            },
+            {
+              "time": "2026-12-17T15:59:13Z",
+              "action": "skipped",
+              "detail": "Series skipped: RFC",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50093897711/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-17T15:59:07Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50093897711/attempts/1"
+        },
+        {
+          "time": "2026-12-17T15:59:13Z",
+          "action": "skipped",
+          "detail": "RFC",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50093897711/attempts/1"
+        }
+      ]
+    }
+  ]
 }
