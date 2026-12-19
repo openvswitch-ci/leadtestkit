@@ -1,4 +1,75 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 541516,
+      "name": "[ovs-dev] net: openvswitch: only export ND data for zero ICMPv6 code",
+      "version": 1,
+      "date": "2026-12-19T04:33:10+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541516",
+      "submitter": {
+        "name": "l1za0.sec---",
+        "email": "l1za0.sec@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-19T12:03:01Z",
+      "finished": "2026-12-19T12:03:13Z",
+      "patches": [
+        {
+          "id": 2369154,
+          "number": 1,
+          "name": "[ovs-dev] net: openvswitch: only export ND data for zero ICMPv6 code",
+          "msgid": "<20261219043310.3857143-1-l1za0.sec@gmail.com>",
+          "subject": "[ovs-dev] [PATCH] net: openvswitch: only export ND data for zero ICMPv6 code",
+          "sender": {
+            "name": "l1za0.sec---",
+            "email": "l1za0.sec@gmail.com"
+          },
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-19T12:03:06Z",
+              "action": "discovered",
+              "detail": "Found in series 541516.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50483982484/attempts/1"
+            },
+            {
+              "time": "2026-12-19T12:03:18Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50483982484/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-19T12:03:01Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50483982484/attempts/1"
+        },
+        {
+          "time": "2026-12-19T12:03:12Z",
+          "action": "submitter",
+          "detail": "Patchwork recorded l1za0.sec--- via dev <ovs-dev@openvswitch.org>, rewritten by the list; the sender of the patch email is \"l1za0.sec---\" <l1za0.sec@gmail.com>.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50483982484/attempts/1"
+        },
+        {
+          "time": "2026-12-19T12:03:12Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50483982484/attempts/1"
+        },
+        {
+          "time": "2026-12-19T12:03:18Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50483982484/attempts/1"
+        }
+      ]
+    }
+  ]
 }
