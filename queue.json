@@ -266,6 +266,18 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50644917587/attempts/1"
+            },
+            {
+              "time": "2026-12-20T16:04:26Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062796.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50646506430/attempts/1"
+            },
+            {
+              "time": "2026-12-20T16:04:50Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062800.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50646506430/attempts/1"
             }
           ]
         },
@@ -477,6 +489,18 @@
               "detail": "Build and Test run 50646347908, attempt 1: in_progress.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50646506430/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/50646347908/attempts/1"
+            },
+            {
+              "time": "2026-12-20T16:04:37Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062797.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50646506430/attempts/1"
+            },
+            {
+              "time": "2026-12-20T16:05:02Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_FreeBSD_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062801.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50646506430/attempts/1"
             }
           ]
         }
