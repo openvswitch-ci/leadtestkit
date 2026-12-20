@@ -1,4 +1,178 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 541663,
+      "name": "Clone offloaded flow on foreign PMD.",
+      "version": 2,
+      "date": "2026-12-20T15:29:44+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541663",
+      "submitter": {
+        "name": "Eli Britstein",
+        "email": "elibr@nvidia.com"
+      },
+      "total": 2,
+      "cover_id": 2369558,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "64638dac3fc5d122e01a1236fb8a2d959b9e82e4",
+        "why": "default"
+      },
+      "branch": "series_541663",
+      "discovered": "2026-12-20T15:32:06Z",
+      "started": "2026-12-20T15:32:13Z",
+      "patches": [
+        {
+          "id": 2369559,
+          "number": 1,
+          "name": "[ovs-dev,v2,1/2] ofproto-dpif-upcall: Allow creating ukey from cloned flows.",
+          "msgid": "<20261220152946.2143013-2-elibr@nvidia.com>",
+          "subject": "[ovs-dev] [PATCH v2 1/2] ofproto-dpif-upcall: Allow creating ukey from cloned flows.",
+          "sender": {
+            "name": "Eli Britstein",
+            "email": "elibr@nvidia.com"
+          },
+          "status": "pushed",
+          "sha": "eeb9f30b9a653168c2ae8431b4c7d94a220474a5",
+          "pushed": "2026-12-20T15:32:32Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (64638dac3fc5).",
+              "updated": "2026-12-20T15:32:32Z",
+              "completed": "2026-12-20T15:32:32Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541663.2369559.apply-robot.final.1797780733.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541663-2369559-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-20T15:32:35Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-20T15:32:12Z",
+              "action": "discovered",
+              "detail": "Found in series 541663.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            },
+            {
+              "time": "2026-12-20T15:32:32Z",
+              "action": "applied",
+              "detail": "Commit eeb9f30b9a653168c2ae8431b4c7d94a220474a5 on base main (64638dac3fc5d122e01a1236fb8a2d959b9e82e4).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            },
+            {
+              "time": "2026-12-20T15:32:33Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541663 to eeb9f30b9a653168c2ae8431b4c7d94a220474a5.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            },
+            {
+              "time": "2026-12-20T15:32:35Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit eeb9f30b9a653168c2ae8431b4c7d94a220474a5 (request 541663-2369559-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            },
+            {
+              "time": "2026-12-20T15:32:36Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541663.2369559.apply-robot.final.1797780733.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2369560,
+          "number": 2,
+          "name": "[ovs-dev,v2,2/2] dpif-netdev: Clone flow on foreign PMD.",
+          "msgid": "<20261220152946.2143013-3-elibr@nvidia.com>",
+          "subject": "[ovs-dev] [PATCH v2 2/2] dpif-netdev: Clone flow on foreign PMD.",
+          "sender": {
+            "name": "Eli Britstein",
+            "email": "elibr@nvidia.com"
+          },
+          "status": "applied",
+          "sha": "2ccb354c60073867223308caba14362f5eb51b56",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (64638dac3fc5).",
+              "updated": "2026-12-20T15:32:32Z",
+              "completed": "2026-12-20T15:32:32Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541663.2369560.apply-robot.final.1797780733.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-20T15:32:12Z",
+              "action": "discovered",
+              "detail": "Found in series 541663.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            },
+            {
+              "time": "2026-12-20T15:32:32Z",
+              "action": "applied",
+              "detail": "Commit 2ccb354c60073867223308caba14362f5eb51b56 on base main (64638dac3fc5d122e01a1236fb8a2d959b9e82e4).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            },
+            {
+              "time": "2026-12-20T15:32:37Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541663.2369560.apply-robot.final.1797780733.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-20T15:32:06Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+        },
+        {
+          "time": "2026-12-20T15:32:12Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+        },
+        {
+          "time": "2026-12-20T15:32:30Z",
+          "action": "base-selected",
+          "detail": "main at 64638dac3fc5d122e01a1236fb8a2d959b9e82e4: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50643278994/attempts/1"
+        }
+      ]
+    }
+  ]
 }
