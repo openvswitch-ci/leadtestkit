@@ -291,7 +291,7 @@
             "name": "Eli Britstein",
             "email": "elibr@nvidia.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "2ccb354c60073867223308caba14362f5eb51b56",
           "pushed": "2026-12-20T15:50:55Z",
           "runs": [
@@ -523,6 +523,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.541663.2369560.github-robot-build-and-test.final.1797780733.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50648122089/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/50646347908/attempts/1"
+            },
+            {
+              "time": "2026-12-20T16:29:20Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50648122089/attempts/1"
             }
           ]
         }
