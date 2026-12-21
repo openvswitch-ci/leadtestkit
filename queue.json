@@ -33,7 +33,7 @@
             "name": "Eelco Chaudron",
             "email": "echaudron@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "1ccc2eda6dd8e30d5a6503956f5be609f566dd94",
           "pushed": "2026-12-21T15:38:42Z",
           "runs": [
@@ -273,6 +273,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Eelco Chaudron\" <echaudron@ovn.org>. Message-ID: <leadtest.541844.2370053.github-robot-build-and-test.reply.1797867516.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50842040786/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/50836305351/attempts/1"
+            },
+            {
+              "time": "2026-12-21T16:11:14Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50842040786/attempts/1"
             }
           ]
         }
