@@ -1,4 +1,215 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 541877,
+      "name": "[ovs-dev] dpif-netlink-rtnl: Set default source port range for Geneve tunnels.",
+      "version": 1,
+      "date": "2026-12-21T16:17:28+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541877",
+      "submitter": {
+        "name": "Enno Richter",
+        "email": "enno@nerdworks.de"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "64638dac3fc5d122e01a1236fb8a2d959b9e82e4",
+        "why": "default"
+      },
+      "branch": "series_541877",
+      "discovered": "2026-12-21T18:58:28Z",
+      "started": "2026-12-21T18:59:10Z",
+      "patches": [
+        {
+          "id": 2370202,
+          "number": 1,
+          "name": "[ovs-dev] dpif-netlink-rtnl: Set default source port range for Geneve tunnels.",
+          "msgid": "<20261221161728.60418-1-enno@nerdworks.de>",
+          "subject": "[ovs-dev] [PATCH] dpif-netlink-rtnl: Set default source port range for Geneve tunnels.",
+          "sender": {
+            "name": "Enno Richter",
+            "email": "enno@nerdworks.de"
+          },
+          "status": "pushed",
+          "sha": "f07484a41b396b4ac8f16e10b01cf7ccdb301116",
+          "pushed": "2026-12-21T18:59:23Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (64638dac3fc5).",
+              "updated": "2026-12-21T18:59:23Z",
+              "completed": "2026-12-21T18:59:23Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541877.2370202.apply-robot.final.1797879550.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541877-2370202-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-21T18:59:26Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-21T18:58:44Z",
+              "action": "discovered",
+              "detail": "Found in series 541877.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+            },
+            {
+              "time": "2026-12-21T18:59:23Z",
+              "action": "applied",
+              "detail": "Commit f07484a41b396b4ac8f16e10b01cf7ccdb301116 on base main (64638dac3fc5d122e01a1236fb8a2d959b9e82e4).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+            },
+            {
+              "time": "2026-12-21T18:59:24Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541877 to f07484a41b396b4ac8f16e10b01cf7ccdb301116.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+            },
+            {
+              "time": "2026-12-21T18:59:26Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit f07484a41b396b4ac8f16e10b01cf7ccdb301116 (request 541877-2370202-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+            },
+            {
+              "time": "2026-12-21T18:59:28Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541877.2370202.apply-robot.final.1797879550.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-21T18:58:28Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+        },
+        {
+          "time": "2026-12-21T18:58:44Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+        },
+        {
+          "time": "2026-12-21T18:59:21Z",
+          "action": "base-selected",
+          "detail": "main at 64638dac3fc5d122e01a1236fb8a2d959b9e82e4: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 541878,
+      "name": "[ovs-dev] ovs-thread: use ovs-atomic acquire/release for ovsthread_stats buckets",
+      "version": 1,
+      "date": "2026-12-21T02:06:17+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541878",
+      "submitter": {
+        "name": "wangyang",
+        "email": "wangyang25@otcaix.iscas.ac.cn"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-21T18:58:28Z",
+      "patches": [
+        {
+          "id": 2370203,
+          "number": 1,
+          "name": "[ovs-dev] ovs-thread: use ovs-atomic acquire/release for ovsthread_stats buckets",
+          "msgid": "<179781877768.3536156.16683869187853476474@otcaix.iscas.ac.cn>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-21T18:58:56Z",
+              "action": "discovered",
+              "detail": "Found in series 541878.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-21T18:58:28Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+        },
+        {
+          "time": "2026-12-21T18:58:56Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 541879,
+      "name": "[ovs-dev] ovs-atomic-gcc4+: add acquire/release/seq_cst barriers",
+      "version": 1,
+      "date": "2026-12-21T07:21:39+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541879",
+      "submitter": {
+        "name": "wangyang",
+        "email": "wangyang25@otcaix.iscas.ac.cn"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-21T18:58:28Z",
+      "patches": [
+        {
+          "id": 2370204,
+          "number": 1,
+          "name": "[ovs-dev] ovs-atomic-gcc4+: add acquire/release/seq_cst barriers",
+          "msgid": "<179783769961.7822.8862492972246684237@otcaix.iscas.ac.cn>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-21T18:59:09Z",
+              "action": "discovered",
+              "detail": "Found in series 541879.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-21T18:58:28Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+        },
+        {
+          "time": "2026-12-21T18:59:09Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50873977027/attempts/1"
+        }
+      ]
+    }
+  ]
 }
