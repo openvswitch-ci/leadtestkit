@@ -12,8 +12,10 @@
         "email": "l1za0.sec@gmail.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "skipped",
+      "reason": "kernel patch",
       "discovered": "2026-12-21T11:36:25Z",
+      "finished": "2026-12-21T12:24:55Z",
       "patches": [
         {
           "id": 2369925,
@@ -25,13 +27,19 @@
             "name": "l1za0.sec---",
             "email": "l1za0.sec@gmail.com"
           },
-          "status": "pending",
+          "status": "skipped",
           "decisions": [
             {
               "time": "2026-12-21T11:36:30Z",
               "action": "discovered",
               "detail": "Found in series 541777.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50789613891/attempts/1"
+            },
+            {
+              "time": "2026-12-21T12:24:58Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50799648275/attempts/1"
             }
           ]
         }
@@ -54,6 +62,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50789613891/attempts/1"
+        },
+        {
+          "time": "2026-12-21T12:24:58Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50799648275/attempts/1"
         }
       ]
     }
