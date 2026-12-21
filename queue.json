@@ -544,6 +544,7 @@
           "status": "pushed",
           "sha": "426f0627d6db642ec849d45d80155647784e279f",
           "pushed": "2026-12-21T19:19:28Z",
+          "comments_seen": 3812997,
           "runs": [
             {
               "kind": "apply",
