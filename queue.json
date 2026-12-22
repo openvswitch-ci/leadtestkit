@@ -1,4 +1,95 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 541964,
+      "name": "[ovs-dev,v2] ovs-atomic-gcc4+: Honor ordering on loads and exchanges.",
+      "version": 2,
+      "date": "2026-12-22T04:09:44+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541964",
+      "submitter": {
+        "name": "wangyang",
+        "email": "wangyang25@otcaix.iscas.ac.cn"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-22T04:14:47Z",
+      "patches": [
+        {
+          "id": 2370527,
+          "number": 1,
+          "name": "[ovs-dev,v2] ovs-atomic-gcc4+: Honor ordering on loads and exchanges.",
+          "msgid": "<179791258408.1450511.13019624792140223507@otcaix.iscas.ac.cn>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-22T04:14:53Z",
+              "action": "discovered",
+              "detail": "Found in series 541964.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50966925914/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-22T04:14:47Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50966925914/attempts/1"
+        },
+        {
+          "time": "2026-12-22T04:14:53Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50966925914/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 541965,
+      "name": "[ovs-dev,v2] ovs-thread: Publish statistics buckets with release and acquire.",
+      "version": 2,
+      "date": "2026-12-22T04:09:44+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=541965",
+      "submitter": {
+        "name": "wangyang",
+        "email": "wangyang25@otcaix.iscas.ac.cn"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-22T04:14:47Z",
+      "patches": [
+        {
+          "id": 2370528,
+          "number": 1,
+          "name": "[ovs-dev,v2] ovs-thread: Publish statistics buckets with release and acquire.",
+          "msgid": "<179791258424.1450511.9511736759900025803@otcaix.iscas.ac.cn>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-22T04:14:59Z",
+              "action": "discovered",
+              "detail": "Found in series 541965.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50966925914/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-22T04:14:47Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50966925914/attempts/1"
+        },
+        {
+          "time": "2026-12-22T04:14:59Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50966925914/attempts/1"
+        }
+      ]
+    }
+  ]
 }
