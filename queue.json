@@ -33,7 +33,7 @@
             "name": "wangyang",
             "email": "wangyang25@otcaix.iscas.ac.cn"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "765d145d736112261b899cdebd81d4af147d7e5e",
           "pushed": "2026-12-22T04:20:53Z",
           "runs": [
@@ -259,6 +259,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.541964.2370527.github-robot-build-and-test.final.1797913246.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50973621536/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/50971194457/attempts/1"
+            },
+            {
+              "time": "2026-12-22T04:55:48Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/50973621536/attempts/1"
             }
           ]
         }
