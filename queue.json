@@ -14,7 +14,7 @@
       "total": 5,
       "status": "new",
       "discovered": "2026-12-22T15:22:45Z",
-      "checked": "2026-12-23T06:37:57Z",
+      "checked": "2026-12-23T07:32:22Z",
       "patches": [],
       "decisions": [
         {
@@ -33,21 +33,76 @@
     },
     {
       "id": 542197,
-      "name": "",
-      "date": "",
+      "name": "openvswitch: reject over-limit IPv6 header chains",
+      "version": 2,
+      "date": "2026-12-23T07:02:17+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542197",
       "submitter": {
-        "email": ""
+        "name": "Shawn Shao",
+        "email": "shawnq1@163.com"
       },
-      "total": 0,
-      "status": "new",
+      "total": 2,
+      "cover_id": 2371252,
+      "status": "skipped",
+      "reason": "kernel patch",
       "discovered": "2026-12-23T07:08:03Z",
-      "patches": [],
+      "finished": "2026-12-23T07:32:22Z",
+      "patches": [
+        {
+          "id": 2371257,
+          "number": 1,
+          "name": "[ovs-dev,net,v2,1/2] openvswitch: reject over-limit IPv6 header chains",
+          "msgid": "<20261223070240.727886-1-shawnq1@163.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-23T07:32:33Z",
+              "action": "discovered",
+              "detail": "Found in series 542197.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51275214223/attempts/1"
+            },
+            {
+              "time": "2026-12-23T07:32:33Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51275214223/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2371258,
+          "number": 2,
+          "name": "[ovs-dev,net,v2,2/2] openvswitch: test IPv6 extension-header limit",
+          "msgid": "<20261223070252.727921-1-shawnq1@163.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-23T07:32:33Z",
+              "action": "discovered",
+              "detail": "Found in series 542197.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51275214223/attempts/1"
+            },
+            {
+              "time": "2026-12-23T07:32:33Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51275214223/attempts/1"
+            }
+          ]
+        }
+      ],
       "decisions": [
         {
           "time": "2026-12-23T07:08:03Z",
           "action": "discovered",
           "detail": "Found in Patchwork.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51272640517/attempts/1"
+        },
+        {
+          "time": "2026-12-23T07:32:33Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51275214223/attempts/1"
         }
       ]
     }
