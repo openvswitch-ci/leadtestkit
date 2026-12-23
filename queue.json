@@ -63,7 +63,7 @@
             "name": "Enno Richter",
             "email": "enno@nerdworks.de"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "d674ed1afec0a3e27bce0276e49cdbb9abefa93f",
           "pushed": "2026-12-23T06:12:49Z",
           "runs": [
@@ -295,6 +295,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.542179.2371211.github-robot-build-and-test.final.1798006362.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51267615158/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/51263540135/attempts/1"
+            },
+            {
+              "time": "2026-12-23T06:41:50Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51267615158/attempts/1"
             }
           ]
         }
