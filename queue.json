@@ -14,7 +14,7 @@
       "total": 5,
       "status": "new",
       "discovered": "2026-12-22T15:22:45Z",
-      "checked": "2026-12-23T14:59:52Z",
+      "checked": "2026-12-23T18:09:07Z",
       "patches": [],
       "decisions": [
         {
@@ -28,6 +28,126 @@
           "action": "incomplete",
           "detail": "Waiting for all 5 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 542313,
+      "name": "[ovs-dev,v2,1/1] mov-avg: Allow reading concurrently with the update.",
+      "version": 2,
+      "date": "2026-12-23T17:03:57+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542313",
+      "submitter": {
+        "name": "Eli Britstein",
+        "email": "elibr@nvidia.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "64638dac3fc5d122e01a1236fb8a2d959b9e82e4",
+        "why": "default"
+      },
+      "branch": "series_542313",
+      "discovered": "2026-12-23T18:08:59Z",
+      "started": "2026-12-23T18:09:23Z",
+      "patches": [
+        {
+          "id": 2371560,
+          "number": 1,
+          "name": "[ovs-dev,v2,1/1] mov-avg: Allow reading concurrently with the update.",
+          "msgid": "<20261223170357.4100602-1-elibr@nvidia.com>",
+          "subject": "[ovs-dev] [PATCH v2 1/1] mov-avg: Allow reading concurrently with the update.",
+          "sender": {
+            "name": "Eli Britstein",
+            "email": "elibr@nvidia.com"
+          },
+          "status": "pushed",
+          "sha": "51130c4f7d953c2f9beff443df8b1822c32841ab",
+          "pushed": "2026-12-23T18:09:29Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (64638dac3fc5).",
+              "updated": "2026-12-23T18:09:29Z",
+              "completed": "2026-12-23T18:09:29Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.542313.2371560.apply-robot.final.1798049363.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "542313-2371560-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-23T18:09:32Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-23T18:09:20Z",
+              "action": "discovered",
+              "detail": "Found in series 542313.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
+            },
+            {
+              "time": "2026-12-23T18:09:29Z",
+              "action": "applied",
+              "detail": "Commit 51130c4f7d953c2f9beff443df8b1822c32841ab on base main (64638dac3fc5d122e01a1236fb8a2d959b9e82e4).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
+            },
+            {
+              "time": "2026-12-23T18:09:30Z",
+              "action": "pushed",
+              "detail": "Updated branch series_542313 to 51130c4f7d953c2f9beff443df8b1822c32841ab.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
+            },
+            {
+              "time": "2026-12-23T18:09:32Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 51130c4f7d953c2f9beff443df8b1822c32841ab (request 542313-2371560-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
+            },
+            {
+              "time": "2026-12-23T18:09:35Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.542313.2371560.apply-robot.final.1798049363.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-23T18:08:59Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
+        },
+        {
+          "time": "2026-12-23T18:09:20Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
+        },
+        {
+          "time": "2026-12-23T18:09:27Z",
+          "action": "base-selected",
+          "detail": "main at 64638dac3fc5d122e01a1236fb8a2d959b9e82e4: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51402605591/attempts/1"
         }
       ]
     }
