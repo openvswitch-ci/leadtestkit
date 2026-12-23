@@ -14,7 +14,7 @@
       "total": 5,
       "status": "new",
       "discovered": "2026-12-22T15:22:45Z",
-      "checked": "2026-12-23T05:32:51Z",
+      "checked": "2026-12-23T06:05:20Z",
       "patches": [],
       "decisions": [
         {
@@ -28,6 +28,51 @@
           "action": "incomplete",
           "detail": "Waiting for all 5 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 542179,
+      "name": "[ovs-dev,v2] dpif-netlink-rtnl: Set default source port range for Geneve tunnels.",
+      "version": 2,
+      "date": "2026-12-23T06:03:07+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542179",
+      "submitter": {
+        "name": "Enno Richter",
+        "email": "enno@nerdworks.de"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-23T06:05:20Z",
+      "patches": [
+        {
+          "id": 2371211,
+          "number": 1,
+          "name": "[ovs-dev,v2] dpif-netlink-rtnl: Set default source port range for Geneve tunnels.",
+          "msgid": "<20261223060307.13427-1-enno@nerdworks.de>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-23T06:05:31Z",
+              "action": "discovered",
+              "detail": "Found in series 542179.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51260224388/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-23T06:05:20Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51260224388/attempts/1"
+        },
+        {
+          "time": "2026-12-23T06:05:31Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51260224388/attempts/1"
         }
       ]
     }
