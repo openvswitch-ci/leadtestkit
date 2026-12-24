@@ -38030,6 +38030,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"mustafa\" <mustafa@medios.digiscrypt.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.542452.2371866.apply-robot.reply.1798109313.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51567186310/attempts/1"
+            },
+            {
+              "time": "2026-12-24T10:57:31Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/063007.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51569612829/attempts/1"
             }
           ]
         }
