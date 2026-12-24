@@ -30,6 +30,126 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
         }
       ]
+    },
+    {
+      "id": 542470,
+      "name": "[ovs-dev,v5] ovsdb-server: Block writes after a clustered read_db() failure.",
+      "version": 5,
+      "date": "2026-12-24T12:11:07+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542470",
+      "submitter": {
+        "name": "mustafa",
+        "email": "mustafa@medios.digiscrypt.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/openvswitch/ovs.git",
+        "branch": "main",
+        "sha": "64638dac3fc5d122e01a1236fb8a2d959b9e82e4",
+        "why": "default"
+      },
+      "branch": "series_542470",
+      "discovered": "2026-12-24T12:11:38Z",
+      "started": "2026-12-24T12:11:45Z",
+      "patches": [
+        {
+          "id": 2371905,
+          "number": 1,
+          "name": "[ovs-dev,v5] ovsdb-server: Block writes after a clustered read_db() failure.",
+          "msgid": "<CAO9RCZWtZyRX79ZT7esxJ-p1g0fSsD0KejxfUMR=ZAqnBLzSsw@mail.gmail.com>",
+          "subject": "[ovs-dev] [PATCH v5] ovsdb-server: Block writes after a clustered read_db() failure.",
+          "sender": {
+            "name": "mustafa",
+            "email": "mustafa@medios.digiscrypt.com"
+          },
+          "status": "pushed",
+          "sha": "1b2bdf52704da5fa0a0fe97f2d8558bbc115641e",
+          "pushed": "2026-12-24T12:11:53Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (64638dac3fc5).",
+              "updated": "2026-12-24T12:11:53Z",
+              "completed": "2026-12-24T12:11:53Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.542470.2371905.apply-robot.final.1798114305.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "542470-2371905-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-24T12:11:57Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-24T12:11:44Z",
+              "action": "discovered",
+              "detail": "Found in series 542470.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+            },
+            {
+              "time": "2026-12-24T12:11:53Z",
+              "action": "applied",
+              "detail": "Commit 1b2bdf52704da5fa0a0fe97f2d8558bbc115641e on base main (64638dac3fc5d122e01a1236fb8a2d959b9e82e4).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+            },
+            {
+              "time": "2026-12-24T12:11:55Z",
+              "action": "pushed",
+              "detail": "Updated branch series_542470 to 1b2bdf52704da5fa0a0fe97f2d8558bbc115641e.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+            },
+            {
+              "time": "2026-12-24T12:11:57Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 1b2bdf52704da5fa0a0fe97f2d8558bbc115641e (request 542470-2371905-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+            },
+            {
+              "time": "2026-12-24T12:11:59Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.542470.2371905.apply-robot.final.1798114305.1@ovn.org>.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-24T12:11:38Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+        },
+        {
+          "time": "2026-12-24T12:11:44Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+        },
+        {
+          "time": "2026-12-24T12:11:52Z",
+          "action": "base-selected",
+          "detail": "main at 64638dac3fc5d122e01a1236fb8a2d959b9e82e4: default.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51581650098/attempts/1"
+        }
+      ]
     }
   ]
 }
