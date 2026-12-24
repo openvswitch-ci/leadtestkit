@@ -30,6 +30,112 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
         }
       ]
+    },
+    {
+      "id": 542495,
+      "name": "[ovs-dev,net] openvswitch: check key->eth.type in execute_dec_ttl()",
+      "version": 1,
+      "date": "2026-12-24T11:36:36+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542495",
+      "submitter": {
+        "name": "Zong Cao",
+        "email": "zong.carry@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-24T14:35:17Z",
+      "finished": "2026-12-24T14:35:17Z",
+      "patches": [
+        {
+          "id": 2371948,
+          "number": 1,
+          "name": "[ovs-dev,net] openvswitch: check key->eth.type in execute_dec_ttl()",
+          "msgid": "<20261224113636.647440-1-zong.carry@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-24T14:35:22Z",
+              "action": "discovered",
+              "detail": "Found in series 542495.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+            },
+            {
+              "time": "2026-12-24T14:35:22Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-24T14:35:17Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+        },
+        {
+          "time": "2026-12-24T14:35:22Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 542496,
+      "name": "[ovs-dev,net] net: drop wrong family routes to fix 43 type confusions in 14 subsystems",
+      "version": 1,
+      "date": "2026-12-23T21:22:09+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542496",
+      "submitter": {
+        "name": "Juan Agustin Niccolini",
+        "email": "juanagusnicco@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-24T14:35:17Z",
+      "finished": "2026-12-24T14:35:17Z",
+      "patches": [
+        {
+          "id": 2371949,
+          "number": 1,
+          "name": "[ovs-dev,net] net: drop wrong family routes to fix 43 type confusions in 14 subsystems",
+          "msgid": "<20261223212209.39051-1-juanagusnicco@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-24T14:35:28Z",
+              "action": "discovered",
+              "detail": "Found in series 542496.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+            },
+            {
+              "time": "2026-12-24T14:35:28Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-24T14:35:17Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+        },
+        {
+          "time": "2026-12-24T14:35:28Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51603760552/attempts/1"
+        }
+      ]
     }
   ]
 }
