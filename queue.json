@@ -66,7 +66,6 @@
           "status": "pushed",
           "sha": "1b2bdf52704da5fa0a0fe97f2d8558bbc115641e",
           "pushed": "2026-12-24T12:11:53Z",
-          "comments_pending": true,
           "runs": [
             {
               "kind": "apply",
