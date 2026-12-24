@@ -30,6 +30,51 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
         }
       ]
+    },
+    {
+      "id": 542516,
+      "name": "[ovs-dev,v5] xlate: Skip tnl-neigh snoop for routed remotes.",
+      "version": 5,
+      "date": "2026-12-24T17:28:37+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542516",
+      "submitter": {
+        "name": "Girish Kumar",
+        "email": "2girishkumar@gmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-24T17:45:57Z",
+      "patches": [
+        {
+          "id": 2371991,
+          "number": 1,
+          "name": "[ovs-dev,v5] xlate: Skip tnl-neigh snoop for routed remotes.",
+          "msgid": "<20261224172837.2289-1-2girishkumar@gmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-24T17:46:17Z",
+              "action": "discovered",
+              "detail": "Found in series 542516.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51633608606/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-24T17:45:57Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51633608606/attempts/1"
+        },
+        {
+          "time": "2026-12-24T17:46:17Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51633608606/attempts/1"
+        }
+      ]
     }
   ]
 }
