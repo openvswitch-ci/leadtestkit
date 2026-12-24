@@ -63,7 +63,7 @@
             "name": "Girish Kumar",
             "email": "2girishkumar@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "f983db982314dbd819246158f4ddd5888d4126cf",
           "pushed": "2026-12-24T17:47:40Z",
           "runs": [
@@ -277,6 +277,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.542516.2371991.github-robot-build-and-test.final.1798134453.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51638310387/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/51637588148/attempts/1"
+            },
+            {
+              "time": "2026-12-24T18:17:53Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51638310387/attempts/1"
             }
           ]
         }
