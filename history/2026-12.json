@@ -36599,6 +36599,44 @@
       ]
     },
     {
+      "id": 542079,
+      "name": "",
+      "version": 1,
+      "date": "2026-12-22T09:20:48+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542079",
+      "submitter": {
+        "name": "lvjunyu",
+        "email": "lvjunyu@cmss.chinamobile.com"
+      },
+      "total": 5,
+      "status": "skipped",
+      "reason": "series never completed",
+      "discovered": "2026-12-22T15:22:45Z",
+      "checked": "2026-12-25T14:52:55Z",
+      "finished": "2026-12-25T15:22:55Z",
+      "patches": [],
+      "decisions": [
+        {
+          "time": "2026-12-22T15:22:45Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
+        },
+        {
+          "time": "2026-12-22T15:22:51Z",
+          "action": "incomplete",
+          "detail": "Waiting for all 5 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
+        },
+        {
+          "time": "2026-12-25T15:23:01Z",
+          "action": "skipped",
+          "detail": "series never completed",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51806425511/attempts/1"
+        }
+      ]
+    },
+    {
       "id": 542179,
       "name": "[ovs-dev,v2] dpif-netlink-rtnl: Set default source port range for Geneve tunnels.",
       "version": 2,
