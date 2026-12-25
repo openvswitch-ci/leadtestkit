@@ -12,9 +12,11 @@
         "email": "lvjunyu@cmss.chinamobile.com"
       },
       "total": 5,
-      "status": "new",
+      "status": "skipped",
+      "reason": "series never completed",
       "discovered": "2026-12-22T15:22:45Z",
       "checked": "2026-12-25T14:52:55Z",
+      "finished": "2026-12-25T15:22:55Z",
       "patches": [],
       "decisions": [
         {
@@ -28,6 +30,12 @@
           "action": "incomplete",
           "detail": "Waiting for all 5 patches.",
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51091171242/attempts/1"
+        },
+        {
+          "time": "2026-12-25T15:23:01Z",
+          "action": "skipped",
+          "detail": "series never completed",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51806425511/attempts/1"
         }
       ]
     }
