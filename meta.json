@@ -6,7 +6,7 @@
     "project": "openvswitch",
     "test_repo": "github.com/openvswitch-ci/ovs-test"
   },
-  "tools_synced": "2026-12-19T00:45:10Z",
+  "tools_synced": "2026-12-26T00:52:43Z",
   "events": {
     "series-completed": 5515031
   },
