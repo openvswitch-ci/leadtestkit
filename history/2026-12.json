@@ -39239,6 +39239,70 @@
           "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/51905496762/attempts/1"
         }
       ]
+    },
+    {
+      "id": 542826,
+      "name": "[ovs-dev,net] net: openvswitch: keep room for the packet when an upcall dumps actions",
+      "version": 1,
+      "date": "2026-12-27T14:58:25+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542826",
+      "submitter": {
+        "name": "SefFox",
+        "email": "seffox@proton.me"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-27T16:39:16Z",
+      "finished": "2026-12-27T16:39:16Z",
+      "patches": [
+        {
+          "id": 2373010,
+          "number": 1,
+          "name": "[ovs-dev,net] net: openvswitch: keep room for the packet when an upcall dumps actions",
+          "msgid": "<20261227-ovs-upcall-room-v1-1-3e57c2fa7125@proton.me>",
+          "subject": "[ovs-dev] [PATCH net] net: openvswitch: keep room for the packet when an upcall dumps actions",
+          "sender": {
+            "name": "SefFox",
+            "email": "seffox@proton.me"
+          },
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-27T16:39:22Z",
+              "action": "discovered",
+              "detail": "Found in series 542826.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52136965564/attempts/1"
+            },
+            {
+              "time": "2026-12-27T16:39:28Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52136965564/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-27T16:39:16Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52136965564/attempts/1"
+        },
+        {
+          "time": "2026-12-27T16:39:28Z",
+          "action": "submitter",
+          "detail": "Patchwork recorded SefFox via B4 Relay <seffox@proton.me>, rewritten by the list; the sender of the patch email is \"SefFox\" <seffox@proton.me>.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52136965564/attempts/1"
+        },
+        {
+          "time": "2026-12-27T16:39:28Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52136965564/attempts/1"
+        }
+      ]
     }
   ]
 }
