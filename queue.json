@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 542885,
+      "name": "[ovs-dev] timeval: Bound millisecond formatting.",
+      "version": 1,
+      "date": "2026-12-28T06:07:17+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542885",
+      "submitter": {
+        "name": "Филимонова Анастасия Владимировна",
+        "email": "nastentsiya.filimonova@gmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-28T06:24:45Z",
+      "patches": [
+        {
+          "id": 2373106,
+          "number": 1,
+          "name": "[ovs-dev] timeval: Bound millisecond formatting.",
+          "msgid": "<9ccb5fa0-41be-4dbf-b910-32131736676f@gmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-28T06:24:58Z",
+              "action": "discovered",
+              "detail": "Found in series 542885.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52236836720/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-28T06:24:45Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52236836720/attempts/1"
+        },
+        {
+          "time": "2026-12-28T06:24:58Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52236836720/attempts/1"
+        }
+      ]
+    }
+  ]
 }
