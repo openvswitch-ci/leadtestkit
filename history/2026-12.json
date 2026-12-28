@@ -39381,6 +39381,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Филимонова Анастасия Владимировна\" <nastentsiya.filimonova@gmail.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.542885.2373106.apply-robot.reply.1798439165.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52238826556/attempts/1"
+            },
+            {
+              "time": "2026-12-28T06:39:36Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/063070.html",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52240906370/attempts/1"
             }
           ]
         }
