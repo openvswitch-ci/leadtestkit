@@ -1,4 +1,35 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 542934,
+      "name": "",
+      "version": 2,
+      "date": "2026-12-28T11:42:31+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=542934",
+      "submitter": {
+        "name": "Vladimir Vdovin",
+        "email": "deliran@verdict.gg"
+      },
+      "total": 4,
+      "status": "new",
+      "discovered": "2026-12-28T12:23:45Z",
+      "checked": "2026-12-28T12:23:45Z",
+      "patches": [],
+      "decisions": [
+        {
+          "time": "2026-12-28T12:23:45Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52294021143/attempts/1"
+        },
+        {
+          "time": "2026-12-28T12:23:51Z",
+          "action": "incomplete",
+          "detail": "Waiting for all 4 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52294021143/attempts/1"
+        }
+      ]
+    }
+  ]
 }
