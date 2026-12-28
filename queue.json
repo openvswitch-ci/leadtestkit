@@ -33,7 +33,7 @@
             "name": "Филимонова Анастасия Владимировна",
             "email": "nastentsiya.filimonova@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "766762f875cc415624c7407d664da51e4fbed6a1",
           "pushed": "2026-12-28T06:45:56Z",
           "runs": [
@@ -265,6 +265,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.542894.2373123.github-robot-build-and-test.final.1798440349.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52245087023/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/52242093582/attempts/1"
+            },
+            {
+              "time": "2026-12-28T07:17:04Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52245087023/attempts/1"
             }
           ]
         }
