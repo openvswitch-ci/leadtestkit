@@ -1,4 +1,58 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 543040,
+      "name": "[ovs-dev,net-next] selftests: openvswitch: flush the upcall listener's first line",
+      "version": 1,
+      "date": "2026-12-29T04:28:44+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=543040",
+      "submitter": {
+        "name": "Eva Kurchatova",
+        "email": "eva.kurchatova@virtuozzo.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2026-12-29T04:47:10Z",
+      "finished": "2026-12-29T04:47:10Z",
+      "patches": [
+        {
+          "id": 2373569,
+          "number": 1,
+          "name": "[ovs-dev,net-next] selftests: openvswitch: flush the upcall listener's first line",
+          "msgid": "<20261229042851.4185779-1-eva.kurchatova@virtuozzo.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-29T04:47:16Z",
+              "action": "discovered",
+              "detail": "Found in series 543040.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52450098643/attempts/1"
+            },
+            {
+              "time": "2026-12-29T04:47:16Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52450098643/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-29T04:47:10Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52450098643/attempts/1"
+        },
+        {
+          "time": "2026-12-29T04:47:16Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52450098643/attempts/1"
+        }
+      ]
+    }
+  ]
 }
