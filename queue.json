@@ -1,4 +1,50 @@
 {
   "schema": 14,
-  "series": []
+  "series": [
+    {
+      "id": 543384,
+      "name": "[ovs-dev] bridge: Apply the timeout policy of a newly added CT zone.",
+      "version": 1,
+      "date": "2026-12-31T02:17:15+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=543384",
+      "submitter": {
+        "name": "Thilak Raj Surendra Babu",
+        "email": "s.thilakraj@gmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-31T02:21:16Z",
+      "patches": [
+        {
+          "id": 2374848,
+          "number": 1,
+          "name": "[ovs-dev] bridge: Apply the timeout policy of a newly added CT zone.",
+          "msgid": "<20261231021715.990201-1-s.thilakraj@gmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-31T02:21:22Z",
+              "action": "discovered",
+              "detail": "Found in series 543384.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52883828365/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-31T02:21:16Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52883828365/attempts/1"
+        },
+        {
+          "time": "2026-12-31T02:21:22Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52883828365/attempts/1"
+        }
+      ]
+    }
+  ]
 }
