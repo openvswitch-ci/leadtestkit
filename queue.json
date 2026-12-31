@@ -33,7 +33,7 @@
             "name": "Thilak Raj Surendra Babu",
             "email": "s.thilakraj@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "62a55f43ddac825430f99542a3db3e65982e04a7",
           "pushed": "2026-12-31T02:23:03Z",
           "runs": [
@@ -265,6 +265,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.543384.2374848.github-robot-build-and-test.final.1798683778.1@ovn.org>.",
               "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52887673959/attempts/1",
               "workflow_url": "https://github.com/openvswitch-ci/ovs-test/actions/runs/52885849339/attempts/1"
+            },
+            {
+              "time": "2026-12-31T02:52:59Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/52889539629/attempts/1"
             }
           ]
         }
