@@ -1,0 +1,101 @@
+{
+  "schema": 14,
+  "series": [
+    {
+      "id": 543508,
+      "name": "net: openvswitch: fix a feature leak on a failed change",
+      "version": 10,
+      "date": "2027-01-01T09:53:42+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/openvswitch/list/?series=543508",
+      "submitter": {
+        "name": "Minxi Hou",
+        "email": "houminxi@gmail.com"
+      },
+      "total": 3,
+      "cover_id": 2375109,
+      "status": "skipped",
+      "reason": "kernel patch",
+      "discovered": "2027-01-01T09:56:47Z",
+      "finished": "2027-01-01T09:56:47Z",
+      "patches": [
+        {
+          "id": 2375110,
+          "number": 1,
+          "name": "[ovs-dev,net,v10,1/3] net: openvswitch: read the datapath features once when sending an upcall",
+          "msgid": "<6781c97a7c28e17e2bda63ad670cd6de4816c1b2.1798727565.git.houminxi@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2027-01-01T09:56:53Z",
+              "action": "discovered",
+              "detail": "Found in series 543508.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+            },
+            {
+              "time": "2027-01-01T09:56:53Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2375111,
+          "number": 2,
+          "name": "[ovs-dev,net,v10,2/3] net: openvswitch: do not record user features when the change fails",
+          "msgid": "<3a1b3f0df86fc3ca56fb9141aa37704429d095a2.1798727565.git.houminxi@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2027-01-01T09:56:53Z",
+              "action": "discovered",
+              "detail": "Found in series 543508.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+            },
+            {
+              "time": "2027-01-01T09:56:53Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2375112,
+          "number": 3,
+          "name": "[ovs-dev,net,v10,3/3] net: openvswitch: annotate lockless user feature readers",
+          "msgid": "<c56e550f7dff68dd9c08433f32dba1e9c87d14db.1798727565.git.houminxi@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2027-01-01T09:56:53Z",
+              "action": "discovered",
+              "detail": "Found in series 543508.",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+            },
+            {
+              "time": "2027-01-01T09:56:53Z",
+              "action": "skipped",
+              "detail": "Series skipped: kernel patch",
+              "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2027-01-01T09:56:47Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+        },
+        {
+          "time": "2027-01-01T09:56:53Z",
+          "action": "skipped",
+          "detail": "kernel patch",
+          "run_url": "https://github.com/openvswitch-ci/leadtestkit/actions/runs/53121884175/attempts/1"
+        }
+      ]
+    }
+  ]
+}
